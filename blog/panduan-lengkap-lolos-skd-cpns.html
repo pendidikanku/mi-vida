@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- ================= VERIFIKASI & ANALYTICS ================= -->
+    <!-- ================= VERIFIKASI & ANALYTICS (PATEN) ================= -->
     <meta name="google-site-verification" content="75ubCjiYygPqON9b7GRoJXlubSUXxWrpn52Il3S9M7U" />
     <meta name="msvalidate.01" content="DC56E95D067F86B7D99F9548AEA3F639" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-P72TBW9CTL"></script>
@@ -26,7 +26,7 @@
     
     <link rel="canonical" href="https://mivida.id/blog/panduan-lengkap-lolos-skd-cpns">
     
-    <!-- ================= FAVICON ================= -->
+    <!-- ================= FAVICON (PATEN) ================= -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%236366f1'/><stop offset='100%' stop-color='%23a855f7'/></linearGradient></defs><rect width='100' height='100' rx='25' fill='url(%23g)'/><path d='M25 70 L25 40 C25 20 50 20 50 40 L50 70 M50 70 L50 40 C50 20 75 20 75 40 L75 70' fill='none' stroke='white' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><circle cx='80' cy='20' r='6' fill='%23f59e0b'/></svg>">
     
     <!-- ================= OPEN GRAPH ================= -->
@@ -96,18 +96,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Apakah ada sistem pengurangan nilai (minus) jika jawaban salah di SKD CPNS 2027?",
+            "name": "Apakah ada pengurangan nilai (sistem minus) jika tebakan jawaban saya salah?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sama sekali tidak ada sistem minus. Jika kamu salah menjawab pada soal TWK dan TIU, maka nilainya adalah 0. Sedangkan untuk soal TKP, nilai opsi paling rendah sekalipun adalah 1. Jadi, pastikan kamu menebak dan mengisi semua jawaban sebelum waktu timer CAT habis!"
+              "text": "Sistem algoritma CAT BKN mutlak tidak menganut sistem minus. Pada soal TWK dan TIU, jawaban benar bernilai 5 poin, dan jika salah atau kosong bernilai 0. Pada sesi TKP, opsi jawaban paling rendah sekalipun tetap mendapat poin 1. Pastikan mengisi seluruh 110 jawaban sebelum waktu timer habis."
             }
           },
           {
             "@type": "Question",
-            "name": "Berapa lama waktu ideal untuk persiapan belajar SKD CPNS 2027?",
+            "name": "Kira-kira berapa lama rentang waktu yang pas untuk mulai persiapan belajar SKD?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sangat bergantung pada daya tangkap masing-masing individu. Namun, para peraih top score umumnya menyarankan waktu 2-3 bulan persiapan intensif (latihan soal CAT 1 hingga 2 jam setiap hari) untuk membentuk *muscle memory* dan insting menguasai ritme SKD yang kejam."
+              "text": "Kandidat yang lolos dengan skor aman umumnya sudah memulai latihan soal secara rutin sejak 2 hingga 3 bulan penuh sebelum masa pendaftaran portal SSCASN resmi dibuka."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bagaimana cara mengatasi kehabisan waktu saat mengerjakan tes TIU?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Terapkan batas maksimal 30 hingga 40 detik per soal. Jika belum menemukan rumus atau pola jawabannya, segera klik tombol lewati dan fokus mengamankan poin di soal verbal maupun deret angka mudah terlebih dahulu."
             }
           }
         ]
@@ -115,9 +123,10 @@
     ]
     </script>
 
+    <!-- ================= GOOGLE ADSENSE (PATEN) ================= -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2313737454653945" crossorigin="anonymous"></script>
     
-    <!-- ================= FONTS & CSS ================= -->
+    <!-- ================= FONTS & CSS (PATEN) ================= -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -134,44 +143,63 @@
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; }
+        html { scroll-behavior: smooth; }
         body { background-color: var(--bg-main); color: var(--text-main); line-height: 1.8; }
         
-        header { position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(15px); border-bottom: 1px solid var(--card-border); box-shadow: 0 2px 10px rgba(0,0,0,0.02);}
+        /* Header */
+        header { position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(15px); border-bottom: 1px solid var(--card-border); box-shadow: 0 2px 10px rgba(0,0,0,0.02); }
         .nav-container { max-width: 1200px; margin: 0 auto; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
         .nav-link { color: var(--text-main); text-decoration: none; font-size: 15px; font-weight: 700; padding: 10px 15px; transition: color 0.3s; }
         .nav-link:hover { color: #4f46e5; }
 
+        /* Layout */
         .blog-layout { max-width: 1100px; margin: 40px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 320px; gap: 40px; align-items: start; }
         
         .article-header { margin-bottom: 40px; }
-        .article-badge { display: inline-block; background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 8px 18px; border-radius: 20px; font-weight: 800; font-size: 13px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.5px;}
-        .article-header h1 { font-size: clamp(30px, 4vw, 44px); font-weight: 800; line-height: 1.25; margin-bottom: 20px; color: #0f172a; letter-spacing: -0.5px;}
+        .article-badge { display: inline-block; background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 8px 18px; border-radius: 20px; font-weight: 800; font-size: 13px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .article-header h1 { font-size: clamp(30px, 4vw, 44px); font-weight: 800; line-height: 1.25; margin-bottom: 20px; color: #0f172a; letter-spacing: -0.5px; }
         .article-meta { color: var(--text-muted); font-size: 14px; display: flex; align-items: center; gap: 12px; }
-        .author-avatar { width: 45px; height: 45px; background: var(--primary-gradient); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 18px;}
+        .author-avatar { width: 45px; height: 45px; background: var(--primary-gradient); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 18px; flex-shrink: 0; }
 
+        /* Main Article Content */
         .article-content { background: var(--bg-card); padding: 45px; border-radius: 24px; border: 1px solid var(--card-border); box-shadow: var(--shadow-soft); font-size: 17.5px; color: #334155; }
-        .article-content h2 { font-size: 26px; font-weight: 800; color: var(--text-main); margin: 45px 0 20px 0; border-bottom: 2px solid var(--card-border); padding-bottom: 12px; }
+        .article-content h2 { font-size: 26px; font-weight: 800; color: var(--text-main); margin: 45px 0 20px 0; border-bottom: 2px solid var(--card-border); padding-bottom: 12px; scroll-margin-top: 90px; }
         .article-content h3 { font-size: 21px; font-weight: 700; color: var(--text-main); margin: 35px 0 15px 0; }
         .article-content p { margin-bottom: 22px; }
         .article-content ul, .article-content ol { margin-bottom: 25px; padding-left: 22px; }
         .article-content li { margin-bottom: 12px; }
         .article-content strong { color: var(--text-main); font-weight: 800; }
         
-        .article-content table { width: 100%; border-collapse: collapse; margin: 30px 0; font-size: 16px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.02);}
+        /* Tables */
+        .article-content table { width: 100%; border-collapse: collapse; margin: 30px 0; font-size: 16px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
         .article-content th, .article-content td { border: 1px solid var(--card-border); padding: 18px; text-align: left; }
         .article-content th { background: #eef2ff; font-weight: 800; color: #312e81; }
         .article-content tr:nth-child(even) { background: #f8fafc; }
         
+        /* Images */
         .article-image-container { margin: 35px 0; text-align: center; }
-        .article-image-container img { width: 100%; height: auto; border-radius: 16px; box-shadow: var(--shadow-soft); border: 1px solid var(--card-border); display: block; background: #f1f5f9; min-height: 250px;}
-        .article-image-caption { font-size: 14.5px; color: var(--text-muted); margin-top: 15px; font-style: italic; font-weight: 600;}
+        .article-image-container img { width: 100%; height: auto; border-radius: 16px; box-shadow: var(--shadow-soft); border: 1px solid var(--card-border); display: block; background: #f1f5f9; min-height: 250px; }
+        .article-image-caption { font-size: 14.5px; color: var(--text-muted); margin-top: 15px; font-style: italic; font-weight: 600; }
         
-        .snippet-box { background: #eef2ff; border-left: 5px solid #4f46e5; padding: 25px; border-radius: 0 12px 12px 0; margin: 30px 0; font-size: 17px; color: #312e81; box-shadow: 0 4px 6px rgba(79, 70, 229, 0.05);}
-        .tip-box { background: #f8fafc; border-left: 5px solid #4f46e5; padding: 25px; border-radius: 0 12px 12px 0; margin: 30px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.02);}
-        .tip-box h3 { margin-top: 0; color: #312e81; font-size: 20px; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; border: none;}
+        /* Highlight Boxes */
+        .snippet-box { background: #eef2ff; border-left: 5px solid #4f46e5; padding: 25px; border-radius: 0 12px 12px 0; margin: 30px 0; font-size: 17px; color: #312e81; box-shadow: 0 4px 6px rgba(79, 70, 229, 0.05); }
+        .tip-box { background: #f8fafc; border-left: 5px solid #4f46e5; padding: 25px; border-radius: 0 12px 12px 0; margin: 30px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
+        .tip-box h3 { margin-top: 0; color: #312e81; font-size: 20px; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; border: none; }
         .highlight-box { background: #fffbeb; border-left: 5px solid #f59e0b; padding: 25px; border-radius: 0 12px 12px 0; margin: 30px 0; }
-        .highlight-box h4 { margin-top: 0; color: #b45309; font-size: 18px; margin-bottom: 10px;}
+        .highlight-box h4 { margin-top: 0; color: #b45309; font-size: 18px; margin-bottom: 10px; }
 
+        /* Affiliate & Monetization Box */
+        .affiliate-box { background: linear-gradient(to right, #eef2ff, #ffffff); border: 2px solid #c7d2fe; border-radius: 16px; padding: 25px; margin: 35px 0; display: flex; flex-direction: column; gap: 15px; }
+        .affiliate-badge { display: inline-block; background: #f59e0b; color: #ffffff; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 6px; text-transform: uppercase; width: fit-content; }
+        .affiliate-box h4 { margin: 0; font-size: 19px; color: #0f172a; }
+        .affiliate-box p { margin: 0; font-size: 15.5px; color: #475569; }
+        .affiliate-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 5px; }
+        .aff-btn-primary { background: #4f46e5; color: #ffffff !important; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none !important; transition: 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+        .aff-btn-primary:hover { background: #312e81; transform: translateY(-2px); }
+        .aff-btn-secondary { background: #ffffff; color: #4f46e5 !important; border: 1.5px solid #4f46e5; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none !important; transition: 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+        .aff-btn-secondary:hover { background: #eef2ff; }
+
+        /* Reference & Internal Links */
         .reference-box { background: #f8fafc; border: 1px solid var(--card-border); padding: 25px; border-radius: 16px; margin-top: 40px; font-size: 15px; }
         .reference-box h4 { margin-top: 0; margin-bottom: 12px; font-size: 18px; color: var(--text-main); border: none; padding-bottom: 0; }
         .reference-box ul { list-style-type: disc; margin-bottom: 0; padding-left: 20px; }
@@ -181,32 +209,39 @@
         a.internal-link { color: #4f46e5; font-weight: 700; text-decoration: none; border-bottom: 1px dashed #4f46e5; transition: 0.2s; }
         a.internal-link:hover { border-bottom-style: solid; color: #312e81; }
 
+        /* CTA Box (Tryout + VIP Bundle) */
         .cta-box { background: var(--primary-gradient); padding: 45px; border-radius: 20px; color: white; text-align: center; margin: 50px 0; box-shadow: 0 15px 30px rgba(79, 70, 229, 0.2); }
-        .cta-box h3 { color: white !important; margin-top: 0; font-size: 28px; border: none; padding: 0;}
-        .cta-box p { color: #eef2ff; font-size: 18px;}
-        .cta-btn { display: inline-block; background: white; color: #312e81 !important; padding: 16px 36px; border-radius: 12px; font-weight: 800; text-decoration: none !important; border: none !important; margin-top: 20px; transition: 0.3s; font-size: 17px; text-transform: uppercase; letter-spacing: 0.5px;}
+        .cta-box h3 { color: white !important; margin-top: 0; font-size: 28px; border: none; padding: 0; }
+        .cta-box p { color: #eef2ff; font-size: 18px; }
+        .cta-btn-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 25px; }
+        .cta-btn { display: inline-block; background: white; color: #312e81 !important; padding: 16px 32px; border-radius: 12px; font-weight: 800; text-decoration: none !important; border: none !important; transition: 0.3s; font-size: 16px; text-transform: uppercase; letter-spacing: 0.5px; }
         .cta-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .cta-btn-vip { display: inline-block; background: #f59e0b; color: #ffffff !important; padding: 16px 32px; border-radius: 12px; font-weight: 800; text-decoration: none !important; border: none !important; transition: 0.3s; font-size: 16px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .cta-btn-vip:hover { background: #d97706; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
 
+        /* Sidebar */
         .sidebar { position: sticky; top: 100px; }
         .toc { background: var(--bg-card); padding: 30px; border-radius: 20px; border: 1px solid var(--card-border); box-shadow: var(--shadow-soft); margin-bottom: 30px; }
-        .toc h3 { font-size: 19px; font-weight: 800; margin-bottom: 15px; color: var(--text-main); border-bottom: 2px solid var(--card-border); padding-bottom: 12px;}
+        .toc h3 { font-size: 19px; font-weight: 800; margin-bottom: 15px; color: var(--text-main); border-bottom: 2px solid var(--card-border); padding-bottom: 12px; }
         .toc ul { list-style: none; padding: 0; }
         .toc li { margin-bottom: 14px; font-size: 15px; }
         .toc a { color: var(--text-muted); text-decoration: none; border: none; transition: 0.2s; display: block; line-height: 1.5; font-weight: 600; }
         .toc a:hover { color: #4f46e5; transform: translateX(5px); }
 
-        .internal-links-box { background: #eef2ff; padding: 30px; border-radius: 16px; border: 1px solid var(--card-border); margin-top: 50px;}
-        .internal-links-box h3 { margin-top: 0; font-size: 20px; color: #0f172a; border: none; padding: 0;}
+        /* Hub Internal Links */
+        .internal-links-box { background: #eef2ff; padding: 30px; border-radius: 16px; border: 1px solid var(--card-border); margin-top: 50px; }
+        .internal-links-box h3 { margin-top: 0; font-size: 20px; color: #0f172a; border: none; padding: 0; }
         .internal-links-box ul { list-style-type: none; padding-left: 0; }
-        .internal-links-box li { margin-bottom: 12px; display: flex; align-items: flex-start;}
-        .internal-links-box li::before { content: "\f101"; font-family: "Font Awesome 6 Free"; font-weight: 900; color: #4f46e5; margin-right: 12px; font-size: 14px; margin-top: 4px;}
+        .internal-links-box li { margin-bottom: 12px; display: flex; align-items: flex-start; }
+        .internal-links-box li::before { content: "\f101"; font-family: "Font Awesome 6 Free"; font-weight: 900; color: #4f46e5; margin-right: 12px; font-size: 14px; margin-top: 4px; }
 
+        /* FAQ */
         .faq-section { margin-top: 50px; }
         .faq-item { border-bottom: 1px solid var(--card-border); padding: 25px 0; }
-        .faq-item h3 { margin: 0 0 12px 0; font-size: 19px; color: #0f172a; border: none; padding: 0;}
-        .faq-item p { margin: 0; color: #475569; font-size: 17px; line-height: 1.7;}
+        .faq-item h3 { margin: 0 0 12px 0; font-size: 19px; color: #0f172a; border: none; padding: 0; }
+        .faq-item p { margin: 0; color: #475569; font-size: 17px; line-height: 1.7; }
 
-        /* ================= MEGA FOOTER ================= */
+        /* ================= MEGA FOOTER (PATEN) ================= */
         footer { padding: 60px 20px 20px 20px; background: var(--bg-card); color: var(--text-muted); font-size: 14px; border-top: 1px solid var(--card-border); margin-top: 50px; }
         .footer-container { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-bottom: 40px; text-align: left; }
         .footer-col h4 { font-size: 16px; font-weight: 800; color: var(--text-main); margin-bottom: 20px; position: relative; padding-bottom: 10px; }
@@ -222,13 +257,14 @@
         @media (max-width: 992px) { 
             .blog-layout { grid-template-columns: 1fr; } 
             .sidebar { position: static; order: -1; margin-bottom: 30px; } 
-            .article-content { padding: 25px; font-size: 16px;} 
-            .article-content table { font-size: 14.5px; display: block; overflow-x: auto; white-space: nowrap;}
+            .article-content { padding: 25px; font-size: 16px; } 
+            .article-content table { font-size: 14.5px; display: block; overflow-x: auto; white-space: nowrap; }
         }
     </style>
 </head>
 <body>
 
+    <!-- ================= HEADER PATEN ================= -->
     <header>
         <div class="nav-container">
             <a href="https://mivida.id" class="logo" style="display: flex; align-items: center; text-decoration: none; border: none;">
@@ -252,7 +288,7 @@
             <article>
                 <div class="article-header">
                     <span class="article-badge"><i class="fa-solid fa-book-open"></i> Panduan Utama SKD</span>
-                    <h1>Panduan Lengkap Lolos SKD CPNS 2027: Bedah Materi, Strategi, & Simulasi</h1>
+                    <h1>Panduan Lengkap Lolos SKD CPNS 2027: Bedah Materi, Strategi, &amp; Simulasi</h1>
                     <div class="article-meta">
                         <div class="author-avatar">MV</div>
                         <div>
@@ -271,17 +307,17 @@
 
                     <p>Gelombang seleksi raya CPNS 2027 sudah mulai menampakkan hilalnya di depan mata. Bagi kamu yang menetapkan ambisi tinggi dan menargetkan sebuah kursi bergengsi sebagai Aparatur Sipil Negara (ASN), ada satu "medan pertempuran berdarah" yang wajib kamu taklukkan tanpa ampun sebelum bisa melangkah lebih jauh: <strong>Seleksi Kompetensi Dasar (SKD)</strong>.</p>
 
-                    <p>Melihat betapa masifnya antusiasme publik, jutaan pesaing tangguh dari seluruh penjuru Indonesia akan saling sikut menjegal demi memperebutkan sisa kuota formasi yang amat sangat terbatas. Di fase kritis ini, metode belajar kuno seperti menghafal buku diktat setebal bantal saja dipastikan <strong>sudah tidak lagi cukup</strong>. Kamu mutlak membutuhkan eksekusi nalar yang cerdas, penguasaan medan pertempuran ujian, dan manajemen waktu tingkat dewa.</p>
+                    <p>Melihat betapa masifnya antusiasme publik, jutaan pesaing tangguh dari seluruh penjuru Indonesia akan saling sikut menjegal demi memperebutkan sisa kuota formasi yang sangat terbatas. Di fase kritis ini, metode belajar kuno seperti menghafal buku diktat setebal bantal saja dipastikan <strong>sudah tidak lagi cukup</strong>. Kamu mutlak membutuhkan eksekusi nalar yang cerdas, penguasaan medan pertempuran ujian, dan manajemen waktu tingkat tinggi.</p>
 
-                    <p>Mari kita luruskan niat dan mulai membedah <em>blueprint</em> strategi utamanya. Di dalam artikel *Masterclass* ini, MiVida akan menuntunmu secara perlahan untuk memahami apa saja materi yang akan keluar menjebakmu di ujian, bagaimana taktik kotor menyiasati soal, hingga cara menyusun jadwal *drilling* belajar yang sangat terarah!</p>
+                    <p>Mari kita luruskan niat dan mulai membedah <em>blueprint</em> strategi utamanya. Di dalam artikel <em>Masterclass</em> ini, MiVida akan menuntunmu secara perlahan untuk memahami apa saja materi yang akan keluar menjebakmu di ujian, bagaimana taktik menyiasati soal, hingga cara menyusun jadwal <em>drilling</em> belajar yang sangat terarah!</p>
 
                     <div class="snippet-box">
                         <strong>🎯 Catatan Singkat Peta Medan Tempur SKD:</strong><br><br>
                         Ujian SKD secara total terdiri dari <strong>110 butir soal</strong> yang harus kamu libas habis dalam limit waktu <strong>100 menit</strong> menggunakan sistem antarmuka CAT BKN. Ada tiga pilar tes raksasa yang akan diujikan:<br><br>
                         1. <strong>TWK (30 soal)</strong> untuk menguji wawasan kebangsaan dan ideologimu.<br>
-                        2. <strong>TIU (35 soal)</strong> untuk menyiksa logika analitik, verbal, & kecepatan berhitungmu.<br>
+                        2. <strong>TIU (35 soal)</strong> untuk menguji logika analitik, verbal, &amp; kecepatan berhitungmu.<br>
                         3. <strong>TKP (45 soal)</strong> untuk menilai kematangan karakter pelayanan emosionalmu.<br><br>
-                        <em>Ingat baik-baik:</em> Targetmu bukan sekadar lulus lolos batas nilai ambang batas (*passing grade*), tapi targetmu adalah masuk peringkat puncak 3 besar formasi!
+                        <em>Ingat baik-baik:</em> Targetmu bukan sekadar lulus batas nilai ambang batas (<em>passing grade</em>), tapi targetmu adalah masuk peringkat puncak 3 besar formasi!
                     </div>
 
                     <h2 id="apa-itu-skd">Apa Itu SKD CPNS dan Mengapa Fasenya Begitu Krusial?</h2>
@@ -290,39 +326,50 @@
                     <p>Mengapa fase SKD ini sangat mematikan bagi mayoritas pelamar?</p>
                     <ul>
                         <li style="margin-bottom: 8px;"><strong>Bobot Nilai Raksasa:</strong> Skor mutlak SKD yang kamu dapatkan akan menyumbang porsi sebesar <strong>40%</strong> dari total nilai penentu kelulusan akhirmu menjadi PNS (sementara 60% sisanya akan diambil dari tes SKB di tahap akhir).</li>
-                        <li><strong>Aturan Perankingan yang Kejam:</strong> Lolos <a href="passing-grade-cpns-nilai-ambang-batas" class="internal-link">passing grade atau nilai ambang batas minimum</a> saja ternyata sama sekali tidak cukup! Kamu harus mati-matian memastikan nilaimu masuk ke dalam jajaran <strong>3 kali lipat jumlah kebutuhan formasi</strong>. Sebagai contoh: Jika instansi kementerian A di jabatan analis hanya butuh 2 orang pegawai, maka kamu WAJIB berada di peringkat 6 teratas secara nasional. Jika kamu ada di peringkat 7 (meski lolos passing grade), kamu tetap gugur!</li>
+                        <li><strong>Aturan Perankingan yang Ketat:</strong> Lolos <a href="passing-grade-cpns-nilai-ambang-batas" class="internal-link">passing grade atau nilai ambang batas minimum</a> saja ternyata sama sekali tidak cukup! Kamu harus mati-matian memastikan nilaimu masuk ke dalam jajaran <strong>3 kali lipat jumlah kebutuhan formasi</strong>. Sebagai contoh: Jika instansi kementerian A di jabatan analis hanya butuh 2 orang pegawai, maka kamu WAJIB berada di peringkat 6 teratas secara nasional. Jika kamu ada di peringkat 7 (meski lolos passing grade), kamu tetap gugur!</li>
                     </ul>
 
                     <h2 id="bedah-materi">Bedah Tuntas 3 Pilar Materi Utama SKD CPNS 2027</h2>
                     <p>Maju perang tanpa pernah mau tahu kelemahan lawan sama saja dengan tindakan konyol bunuh diri. Berdasarkan analisis tajam terhadap <a href="kisi-kisi-cpns-materi-twk-tiu-tkp-terbaru" class="internal-link">bocoran resmi kisi-kisi BKN terbaru</a>, inilah peta kekuatan struktur soal yang akan segera kamu hadapi.</p>
 
                     <h3 style="color: #dc2626; border-bottom: 2px solid #fecaca; padding-bottom: 10px;"><i class="fa-solid fa-flag"></i> 1. Tes Wawasan Kebangsaan (TWK) - 30 Soal</h3>
-                    <p>Zaman di mana kamu disuruh menghafal tahun lahir seorang pahlawan, bunyi teks proklamasi, atau urutan pasal UUD secara buta kini sudah musnah dan lewat. Tren soal TWK saat ini sangat kental terinfeksi dengan nuansa penalaran tinggi alias HOTS (<em>High Order Thinking Skills</em>).</p>
+                    <p>Zaman di mana kamu disuruh menghafal tahun lahir seorang pahlawan, bunyi teks proklamasi, atau urutan pasal UUD secara buta kini sudah musnah dan lewat. Tren soal TWK saat ini sangat kental dengan nuansa penalaran tinggi alias HOTS (<em>High Order Thinking Skills</em>).</p>
                     <ul>
-                        <li style="margin-bottom: 8px;"><strong>Ruang Lingkup Materi Utama:</strong> Menitikberatkan pada Nasionalisme, Pilar Negara (Pancasila & Sejarah NKRI), konsep Bela Negara, Integritas ASN, dan pemahaman tata Bahasa Indonesia yang baik.</li>
+                        <li style="margin-bottom: 8px;"><strong>Ruang Lingkup Materi Utama:</strong> Menitikberatkan pada Nasionalisme, Pilar Negara (Pancasila &amp; Sejarah NKRI), konsep Bela Negara, Integritas ASN, dan pemahaman tata Bahasa Indonesia yang baik.</li>
                         <li><strong>Fokus Taktik Belajar:</strong> Kamu akan banyak disajikan paragraf studi kasus yang rumit (misal: kasus korupsi dana bansos oleh oknum pejabat, atau gesekan konflik sosial SARA di masyarakat). Tugas utamamu adalah menalar tindakan/opini mana yang paling mencerminkan pengamalan butir Pancasila atau spirit undang-undang.</li>
                     </ul>
                     <p>Biar otakmu nggak gampang terjebak oleh nalar opsi yang membingungkan dan ambigu, segera pelajari <a href="tembus-twk-cpns-hots" class="internal-link">Trik Nalar Menembus Soal TWK Tipe HOTS di sini</a>.</p>
 
                     <h3 style="color: #10b981; border-bottom: 2px solid #a7f3d0; padding-bottom: 10px; margin-top: 40px;"><i class="fa-solid fa-calculator"></i> 2. Tes Intelegensia Umum (TIU) - 35 Soal</h3>
-                    <p>TIU adalah momok tes yang paling banyak dan kejam menyita waktu, serta sangat sering bikin kepala peserta "ngebul" berasap. Ini adalah area pembantaian di mana logika numerik dan insting spasial matamu akan diuji keras dalam hitungan detik.</p>
+                    <p>TIU adalah momok tes yang paling banyak menyita waktu, serta sangat sering bikin kepala peserta "ngebul" berasap. Ini adalah area pembantaian di mana logika numerik dan insting spasial matamu akan diuji keras dalam hitungan detik.</p>
                     <ul>
                         <li style="margin-bottom: 8px;"><strong>Kemampuan Verbal:</strong> Menguji ketajaman kemampuan berbahasa logis lewat tes Analogi kata, Silogisme (menarik kesimpulan deduktif/induktif), dan Penalaran Analitik (menyusun posisi duduk).</li>
                         <li style="margin-bottom: 8px;"><strong>Kemampuan Numerik:</strong> Kemahiran berhitung cepat pecahan, menebak irama Deret Angka, Aritmatika Sosial, dan penyelesaian Soal Cerita (jarak/waktu/pekerja).</li>
                         <li><strong>Kemampuan Figural (Spasial):</strong> Melanjutkan pola irama gambar, mencari gambar yang beda, hingga teknik membayangkan rotasi cermin 3 dimensi di dalam otak.</li>
                     </ul>
-                    <p>Merasa punya otak yang lemah di urusan hitungan matematika? Jangan pernah *skip*! Kuasai berbagai manipulasi rumus cepat (selesai kurang dari 40 detik) di <a href="materi-tiu-cpns-lengkap" class="internal-link">Masterclass Panduan Lengkap Bedah Materi TIU CPNS ini</a>.</p>
+                    <p>Merasa kurang percaya diri di urusan hitungan matematika? Jangan pernah <em>skip</em>! Kuasai berbagai manipulasi rumus cepat (selesai kurang dari 40 detik) di <a href="materi-tiu-cpns-lengkap" class="internal-link">Masterclass Panduan Lengkap Bedah Materi TIU CPNS ini</a>.</p>
 
                     <h3 style="color: #4f46e5; border-bottom: 2px solid #c7d2fe; padding-bottom: 10px; margin-top: 40px;"><i class="fa-solid fa-user-shield"></i> 3. Tes Karakteristik Pribadi (TKP) - 45 Soal</h3>
                     <p>Secara teori, tidak ada istilah "salah total" di dalam lautan soal TKP. Setiap opsi pilihan ganda dari A sampai E memiliki bobot kucuran poin mulai dari 1 hingga 5 (jika kamu kosongkan alias tidak dijawab, poinnya 0). Tes ini murni didesain untuk mengukur <em>attitude</em>, kedewasaan emosi, dan tingkat profesionalismemu sebagai seorang calon pelayan masyarakat di pemerintahan.</p>
                     <ul>
-                        <li style="margin-bottom: 8px;"><strong>Ruang Lingkup Materi Utama:</strong> Pelayanan Publik, Jejaring Kerja (*Networking*), adaptasi Sosial Budaya, kemelekan TIK, Profesionalisme, hingga komitmen Anti-Radikalisme.</li>
-                        <li><strong>Fokus Taktik Belajar:</strong> Tolong, buang jauh-jauh ego dan sifat aslimu. Selama durasi tes, posisikan dirimu murni sebagai sesosok ASN robotik idaman yang sangat taat dan tunduk pada aturan Standar Operasional Prosedur (SOP), anti korupsi, dan selalu mendahulukan kepentingan layanan publik di atas urusan pribadi.</li>
+                        <li style="margin-bottom: 8px;"><strong>Ruang Lingkup Materi Utama:</strong> Pelayanan Publik, Jejaring Kerja (<em>Networking</em>), adaptasi Sosial Budaya, kemelekan TIK, Profesionalisme, hingga komitmen Anti-Radikalisme.</li>
+                        <li><strong>Fokus Taktik Belajar:</strong> Tolong, buang jauh-jauh ego dan sifat aslimu. Selama durasi tes, posisikan dirimu murni sebagai sesosok ASN ideal yang sangat taat dan tunduk pada aturan Standar Operasional Prosedur (SOP), anti korupsi, dan selalu mendahulukan kepentingan layanan publik di atas urusan pribadi.</li>
                     </ul>
-                    <p>Cari tahu trik *bypass* untuk selalu meraup poin 5 sempurna lewat artikel <a href="rahasia-skor-maksimal-tkp-cpns" class="internal-link">Rahasia Skor Maksimal Masterclass TKP CPNS</a>.</p>
+                    <p>Cari tahu trik <em>bypass</em> untuk selalu meraup poin 5 sempurna lewat artikel <a href="rahasia-skor-maksimal-tkp-cpns" class="internal-link">Rahasia Skor Maksimal Masterclass TKP CPNS</a>.</p>
 
-                    <h2 id="target-skor">Tabel Target Ambang Batas (*Passing Grade*) SKD 2027</h2>
-                    <p>Sebagai kompas persiapan *tryout* simulasi di rumahmu, jadikan rincian tabel angka di bawah ini sebagai target mati yang harus kamu lewati (berlaku untuk standar Pelamar Formasi Umum):</p>
+                    <!-- SLOT MONETISASI 1: AFILIASI KONTEKSTUAL -->
+                    <div class="affiliate-box">
+                        <span class="affiliate-badge"><i class="fa-solid fa-star"></i> Rekomendasi Amunisi Belajar</span>
+                        <h4>Kuasai Pola Soal HOTS TWK, TIU, &amp; TKP Lebih Cepat!</h4>
+                        <p>Ingin latihan dengan bank soal terkurasi beserta pembahasan rumus cepat yang mudah dipahami? Cek rekomendasi buku cetak modul CPNS terlaris dan program bimbingan belajar SKD terbaik tahun ini.</p>
+                        <div class="affiliate-actions">
+                            <a href="#LINK_AFILIASI_BUKU_SKD" target="_blank" rel="noopener sponsored" class="aff-btn-primary"><i class="fa-solid fa-book"></i> Lihat Buku SKD Terlaris</a>
+                            <a href="#LINK_AFILIASI_BIMBEL" target="_blank" rel="noopener sponsored" class="aff-btn-secondary"><i class="fa-solid fa-graduation-cap"></i> Promo Bimbel CPNS</a>
+                        </div>
+                    </div>
+
+                    <h2 id="target-skor">Tabel Target Ambang Batas (<em>Passing Grade</em>) SKD 2027</h2>
+                    <p>Sebagai kompas persiapan <em>tryout</em> simulasi di rumahmu, jadikan rincian tabel angka di bawah ini sebagai target mati yang harus kamu lewati (berlaku untuk standar Pelamar Formasi Umum):</p>
 
                     <table>
                         <thead>
@@ -367,7 +414,7 @@
                     </table>
 
                     <h2 id="kesalahan-fatal">3 Kesalahan Fatal yang Paling Sering Bikin Pemula Tumbang</h2>
-                    <p>Sangat banyak peserta cerdas dengan IPK tinggi yang terpaksa gagal menyedihkan bukan karena mereka bodoh materinya, tapi karena mereka sangat miskin taktik saat eksekusi. Pastikan kamu mati-matian menghindari tiga ranjau ini:</p>
+                    <p>Sangat banyak peserta cerdas dengan IPK tinggi yang terpaksa gagal bukan karena mereka tidak menguasai materinya, tapi karena mereka kurang taktik saat eksekusi. Pastikan kamu mati-matian menghindari tiga ranjau ini:</p>
 
                     <div class="tip-box">
                         <h3><i class="fa-solid fa-anchor"></i> 1. Menjadi "Paku Bumi" di Soal Sulit</h3>
@@ -376,41 +423,45 @@
 
                     <div class="tip-box">
                         <h3><i class="fa-solid fa-book-skull"></i> 2. Mabuk Metode Hafalan Buta</h3>
-                        <p>Menghafal 36 butir-butir esensi Pancasila secara kaku kata per kata itu memang bagus untuk wawasan, tapi hal itu dipastikan <strong>tidak akan berguna banyak</strong> jika kamu sama sekali tidak bisa menalar dan menganalisis studi kasus nyata (HOTS) di dalam soal TWK. Segera ubah gaya belajarmu dari yang semula *menghafal teks* menjadi gaya belajar <em>menganalisis pola akar masalah</em>.</p>
+                        <p>Menghafal 36 butir-butir esensi Pancasila secara kaku kata per kata itu memang bagus untuk wawasan, tapi hal itu dipastikan <strong>tidak akan berguna banyak</strong> jika kamu sama sekali tidak bisa menalar dan menganalisis studi kasus nyata (HOTS) di dalam soal TWK. Segera ubah gaya belajarmu dari yang semula <em>menghafal teks</em> menjadi gaya belajar <em>menganalisis pola akar masalah</em>.</p>
                     </div>
 
                     <div class="tip-box">
                         <h3><i class="fa-solid fa-desktop"></i> 3. Arogan Meremehkan Tryout Simulasi CAT</h3>
-                        <p>Belajar keras menyendiri dari buku PDF tebal di kamar memang penting, tapi sensasi psikologisnya akan amat sangat berbeda 180 derajat saat mata dan fisikmu kelak dituntut fokus menatap layar monitor BKN yang memiliki <em>timer</em> hitung mundur raksasa di pojok kanan atas. Kepanikan visual inilah yang sering bikin otak peserta mendadak <em>"blank"</em> total.</p>
+                        <p>Belajar keras menyendiri dari buku PDF tebal di kamar memang penting, tapi sensasi psikologisnya akan berbeda 180 derajat saat mata dan fisikmu kelak dituntut fokus menatap layar monitor BKN yang memiliki <em>timer</em> hitung mundur raksasa di pojok kanan atas. Kepanikan visual inilah yang sering bikin otak peserta mendadak <em>"blank"</em> total.</p>
                     </div>
 
                     <h2 id="strategi-eksekusi">Strategi Master Jitu Menaklukkan Ujian di Hari H</h2>
-                    <p>Ingin tampil jauh lebih elegan dan tenang dari ribuan pesaing panik di kanan-kirimu? Terapkan strategi eksekusi militeristik ini saat duduk di depan layar BKN:</p>
+                    <p>Ingin tampil jauh lebih elegan dan tenang dari ribuan pesaing panik di kanan-kirimu? Terapkan strategi eksekusi disiplin ini saat duduk di depan layar BKN:</p>
                     <ol>
-                        <li style="margin-bottom: 12px;"><strong>Diagnosis dan Retas Alur Ujian:</strong> Jangan pernah lugu memulai mengerjakan soal dari nomor 1 secara berurutan kaku. Banyak "veteran CPNS" yang sukses merekomendasikan pola pengerjaan terbalik: <strong>TKP (Karakter) ➔ TWK (Wawasan) ➔ TIU (Hitungan)</strong>. Kenapa? Karena soal TKP bacaannya amat sangat panjang dan butuh energi konsentrasi tinggi saat pasokan oksigen di otakmu masih sangat segar di 45 menit pertama.</li>
+                        <li style="margin-bottom: 12px;"><strong>Diagnosis dan Retas Alur Ujian:</strong> Jangan pernah lugu memulai mengerjakan soal dari nomor 1 secara berurutan kaku. Banyak "veteran CPNS" yang sukses merekomendasikan pola pengerjaan terbalik: <strong>TKP (Karakter) ➔ TWK (Wawasan) ➔ TIU (Hitungan)</strong>. Kenapa? Karena soal TKP bacaannya sangat panjang dan butuh energi konsentrasi tinggi saat pasokan oksigen di otakmu masih segar di 45 menit pertama.</li>
                         <li style="margin-bottom: 12px;"><strong>Tandai dan Segera Tinggalkan:</strong> Manfaatkan semaksimal mungkin fitur tombol "Ragu-ragu" di layar sistem CAT. Jawab tebakan terbaikmu sebisa mungkin, beri tanda ragu-ragu, lalu segera pindah soal. Jangan pernah biarkan layar kosong menyita pikiranmu berlama-lama.</li>
                         <li><strong>Sapu Bersih Agresif di 10 Menit Terakhir:</strong> Ingat hukum ini: Tidak ada sistem minus (pengurangan nilai) jika tebakan jawabanmu salah! Pastikan dengan sangat teliti bahwa tidak ada satu pun nomor soal yang terlewat (kosong) sebelum <em>timer</em> di layarmu menyentuh angka maut 00:00.</li>
                     </ol>
 
                     <h2 id="pentingnya-simulasi">Jangan Cuma Mabuk Teori, Buktikan Insting Tempurmu!</h2>
-                    <p>Setelah mengantongi seluruh <a href="jadwal-cpns-pendaftaran-dan-timeline-lengkap" class="internal-link">bocoran timeline jadwal pendaftaran yang ada</a>, tugas utama dan paling mendesakmu sekarang adalah membangun *muscle memory* (insting refleks). Semakin sering kamu membiasakan dan menyiksa diri menghadapi layar monitor dengan tekanan *timer* waktu yang mencekik, maka akan semakin tajam instingmu menembak jawaban benar di hari H.</p>
+                    <p>Setelah mengantongi seluruh <a href="jadwal-cpns-pendaftaran-dan-timeline-lengkap" class="internal-link">bocoran timeline jadwal pendaftaran yang ada</a>, tugas utama dan paling mendesakmu sekarang adalah membangun <em>muscle memory</em> (insting refleks). Semakin sering kamu membiasakan diri menghadapi layar monitor dengan tekanan <em>timer</em> waktu yang ketat, maka akan semakin tajam instingmu menembak jawaban benar di hari H.</p>
                     
                     <p>Biar ritme belajarmu tidak acak-acakan dan jauh lebih terstruktur, biasakan untuk melakukan simulasi melalui <a href="panduan-latihan-cat-cpns-terlengkap" class="internal-link">platform latihan sistem CAT BKN yang akurat</a>.</p>
 
+                    <!-- SLOT MONETISASI 2: CTA TRYOUT GRATIS & PAKET VIP -->
                     <div class="cta-box">
                         <h3>Waktunya Turun Gunung Menguji Mental Tempurmu!</h3>
-                        <p>Sudah khatam semua buku materi tapi jantung masih deg-degan saat melihat *timer* mundur? Stop baca teori terus-terusan! Mari evaluasi dan telanjangi kelemahan belajarmu hari ini juga dengan sistem <strong>Simulasi CAT Terpadu MiVida</strong>. Uji sejauh mana posisi skor kesiapanmu sekarang untuk menembus 2027!</p>
-                        <a href="../kuis.html?module=cpns1" class="cta-btn">Mulai Tryout SKD Gratis Sekarang <i class="fa-solid fa-arrow-right"></i></a>
+                        <p>Sudah khatam semua buku materi tapi jantung masih deg-degan saat melihat <em>timer</em> mundur? Uji posisi skor kesiapanmu sekarang melalui <strong>Simulasi CAT Terpadu MiVida</strong> atau buka akses penuh paket VIP + E-Book!</p>
+                        <div class="cta-btn-group">
+                            <a href="../kuis.html?module=cpns1" class="cta-btn"><i class="fa-solid fa-play"></i> Mulai Tryout SKD Gratis</a>
+                            <a href="#LINK_PRODUK_VIP_LYNK_MAYAR" target="_blank" rel="noopener" class="cta-btn-vip"><i class="fa-solid fa-crown"></i> Akses VIP 7 Paket + E-Book</a>
+                        </div>
                     </div>
 
                     <h2 id="kesimpulan">Catatan Penutup Buat Kamu Sang Calon Abdi Negara</h2>
-                    <p>Mendobrak dan Lolos dari fase SKD CPNS 2027 bukanlah sebuah misi yang mustahil, asalkan kamu memiliki tingkat konsistensi layaknya baja. Jangan pernah tergiur dan merendahkan diri dengan pola belajar "Sistem Kebut Semalam" (SKS) seminggu sebelum jadwal ujian tiba. Mulailah mencicil secara disiplin 1 hingga 2 jam latihan membedah soal setiap hari mulai dari detik ini.</p>
-                    <p>Jaga asupan kesehatan tubuhmu, pelajari dengan jeli strategi <a href="rincian-formasi-cpns-jurusan-paling-dicari" class="internal-link">memilih intansi formasi yang sepi peminat</a>, dan pastikan kelengkapan legalitas berkasmu aman tak bercela. Semua tangisan dan perjuangan begadang malammu akan terbayar lunas tanpa sisa di saat matamu melihat namamu terukir dengan kata "LULUS" di papan pengumuman nanti. Semangat menolak menyerah, wahai calon Abdi Negara!</p>
+                    <p>Mendobrak dan lolos dari fase SKD CPNS 2027 bukanlah sebuah misi yang mustahil, asalkan kamu memiliki konsistensi tinggi. Jangan pernah tergiur dengan pola belajar "Sistem Kebut Semalam" (SKS) seminggu sebelum jadwal ujian tiba. Mulailah mencicil secara disiplin 1 hingga 2 jam latihan membedah soal setiap hari mulai dari detik ini.</p>
+                    <p>Jaga kesehatan tubuhmu, pelajari dengan jeli strategi <a href="rincian-formasi-cpns-jurusan-paling-dicari" class="internal-link">memilih instansi formasi yang sepi peminat</a>, dan pastikan kelengkapan legalitas berkasmu aman tak bercela. Semua perjuangan begadang malammu akan terbayar lunas di saat matamu melihat namamu terukir dengan kata "LULUS" di papan pengumuman nanti. Semangat berjuang, calon Abdi Negara!</p>
 
                     <div class="reference-box">
-                        <h4><i class="fa-solid fa-link"></i> Referensi Resmi & Sumber Rujukan Valid:</h4>
+                        <h4><i class="fa-solid fa-link"></i> Referensi Resmi &amp; Sumber Rujukan Valid:</h4>
                         <ul>
-                            <li>Buku Panduan Pendaftaran Juknis & Kisi-Kisi Resmi dari portal SSCASN <a href="https://bkn.go.id/" target="_blank" rel="noopener nofollow">Badan Kepegawaian Negara (BKN)</a>.</li>
+                            <li>Buku Panduan Pendaftaran Juknis &amp; Kisi-Kisi Resmi dari portal SSCASN <a href="https://bkn.go.id/" target="_blank" rel="noopener nofollow">Badan Kepegawaian Negara (BKN)</a>.</li>
                             <li>Peraturan Menteri <a href="https://menpan.go.id/" target="_blank" rel="noopener nofollow">PANRB</a> tentang Nilai Ambang Batas Seleksi Kompetensi Dasar Pengadaan Pegawai Negeri Sipil.</li>
                         </ul>
                     </div>
@@ -418,18 +469,18 @@
                     <hr style="border: 0; border-top: 1px solid var(--card-border); margin: 40px 0;">
 
                     <div class="internal-links-box">
-                        <h2 id="internal-links" style="margin-top: 0; font-size: 24px; border: none; padding: 0;">🗺️ Peta Navigasi Belajar & Info Taktis Lanjutan MiVida</h2>
-                        <p style="margin-bottom: 15px; color: #475569; font-size: 16px;">Jangan sampai ada celah informasi yang terlewat! Segera lengkapi amunisi persiapanmu dengan mengobrak-abrik jurnal <em>hacks</em> dari tim editor MiVida di bawah ini:</p>
+                        <h2 id="internal-links" style="margin-top: 0; font-size: 24px; border: none; padding: 0;">🗺️ Peta Navigasi Belajar &amp; Info Taktis Lanjutan MiVida</h2>
+                        <p style="margin-bottom: 15px; color: #475569; font-size: 16px;">Jangan sampai ada celah informasi yang terlewat! Segera lengkapi amunisi persiapanmu dengan mempelajari panduan lanjutan dari tim editor MiVida di bawah ini:</p>
                         <ul>
                             <li><a href="cara-daftar-cpns-panduan-lengkap-sscasn" class="internal-link">Tutorial daftar bikin akun SSCASN tanpa drama gagal upload e-meterai</a>.</li>
-                            <li><a href="rincian-formasi-cpns-jurusan-paling-dicari" class="internal-link">Bedah peta jurusan yang paling jadi rebutan ganas di kementerian pusat</a>.</li>
+                            <li><a href="rincian-formasi-cpns-jurusan-paling-dicari" class="internal-link">Bedah peta jurusan yang paling jadi rebutan di kementerian pusat</a>.</li>
                             <li><a href="jadwal-cpns-pendaftaran-dan-timeline-lengkap" class="internal-link">Pantau timeline resmi jadwal buka-tutup sistem CPNS 2027</a>.</li>
                             <li><a href="passing-grade-cpns-nilai-ambang-batas" class="internal-link">Cek detail update aturan passing grade per kategori formasi</a>.</li>
                             <li><a href="kisi-kisi-cpns-materi-twk-tiu-tkp-terbaru" class="internal-link">Bocoran resmi pergeseran komposisi kisi-kisi BKN terbaru</a>.</li>
                             <li><a href="materi-tiu-cpns-lengkap" class="internal-link">Rumus ajaib bongkar soal hitungan TIU di bawah 40 detik</a>.</li>
-                            <li><a href="tembus-twk-cpns-hots" class="internal-link">Tips nalar tingkat dewa untuk babat TWK HOTS anti ngafal buta</a>.</li>
-                            <li><a href="rahasia-skor-maksimal-tkp-cpns" class="internal-link">Trik licik nyari *clue* jawaban Poin 5 sempurna di ujian TKP</a>.</li>
-                            <li><a href="panduan-latihan-cat-cpns-terlengkap" class="internal-link">Panduan setting tryout mandiri di rumah biar mental nggak kaget pas hari H</a>.</li>
+                            <li><a href="tembus-twk-cpns-hots" class="internal-link">Tips nalar efektif untuk babat TWK HOTS anti hafal buta</a>.</li>
+                            <li><a href="rahasia-skor-maksimal-tkp-cpns" class="internal-link">Trik jitu mencari <em>clue</em> jawaban Poin 5 sempurna di ujian TKP</a>.</li>
+                            <li><a href="panduan-latihan-cat-cpns-terlengkap" class="internal-link">Panduan setting tryout mandiri di rumah biar mental siap pas hari H</a>.</li>
                         </ul>
                     </div>
 
@@ -439,7 +490,7 @@
                     
                     <div class="faq-item">
                         <h3>1. Apakah ada pengurangan nilai (sistem minus) jika tebakan jawaban saya salah?</h3>
-                        <p>Kabar sangat baik untukmu, karena sistem algoritma CAT BKN mutlak <strong>tidak menganut sistem minus</strong>. Pada pengerjaan soal TWK dan TIU, jawaban yang benar akan bernilai 5 poin, dan jika salah (atau kosong) akan bernilai 0. Sedangkan pada sesi TKP, opsi jawaban yang perilakunya paling buruk sekalipun masih akan mendapatkan poin 1. Jadi, aturan emasnya: Pastikan kamu menebak dan memaksakan diri mengisi seluruh 110 jawaban sebelum waktu *timer* ujian habis!</p>
+                        <p>Kabar sangat baik untukmu, karena sistem algoritma CAT BKN mutlak <strong>tidak menganut sistem minus</strong>. Pada pengerjaan soal TWK dan TIU, jawaban yang benar akan bernilai 5 poin, dan jika salah (atau kosong) akan bernilai 0. Sedangkan pada sesi TKP, opsi jawaban yang perilakunya paling rendah sekalipun masih akan mendapatkan poin 1. Jadi, aturan emasnya: Pastikan kamu menebak dan mengisi seluruh 110 jawaban sebelum waktu <em>timer</em> ujian habis!</p>
                     </div>
 
                     <div class="faq-item">
@@ -449,13 +500,14 @@
 
                     <div class="faq-item">
                         <h3>3. Kak, gimana sih caranya mengatasi penyakit kehabisan waktu di tes TIU?</h3>
-                        <p>Rahasia utamanya ada di kemauanmu menekan ego dan menekan <em>skip button</em> (tombol lewati). Otak manusia secara alami cenderung penasaran dan "panas" saat menemui soal matematika rumit yang menantang. Biasakan pendisiplinan militeristik: jika dalam 30-40 detik kamu sama sekali tidak tahu bayangan rumus mana yang harus dipakai, langsung lewati tanpa penyesalan. Fokuskan energimu untuk panen raya poin di soal-soal verbal (sinonim) dan deret angka mudah terlebih dahulu.</p>
+                        <p>Rahasia utamanya ada di kemauanmu menekan ego dan menekan <em>skip button</em> (tombol lewati). Otak manusia secara alami cenderung penasaran dan "panas" saat menemui soal matematika rumit yang menantang. Biasakan pendisiplinan waktu: jika dalam 30-40 detik kamu sama sekali tidak tahu bayangan rumus mana yang harus dipakai, langsung lewati tanpa penyesalan. Fokuskan energimu untuk panen raya poin di soal-soal verbal (analogi/silogisme) dan deret angka mudah terlebih dahulu.</p>
                     </div>
 
                 </div>
             </article>
         </main>
 
+        <!-- ================= SIDEBAR STICKY ================= -->
         <aside class="sidebar">
             <div class="toc">
                 <h3><i class="fa-solid fa-list-ul"></i> Daftar Isi Artikel</h3>
@@ -466,7 +518,7 @@
                     <li><a href="#kesalahan-fatal">3 Kesalahan Fatal Pemula</a></li>
                     <li><a href="#strategi-eksekusi">Strategi Master Eksekusi</a></li>
                     <li><a href="#pentingnya-simulasi">Wajib Coba Simulasi CAT</a></li>
-                    <li><a href="#internal-links">Peta Belajar & Link MiVida</a></li>
+                    <li><a href="#internal-links">Peta Belajar &amp; Link MiVida</a></li>
                     <li><a href="#faq">FAQ Tanya Jawab SKD</a></li>
                 </ul>
             </div>
@@ -482,11 +534,11 @@
 
     </div>
 
-    <!-- ================= MEGA FOOTER ================= -->
+    <!-- ================= MEGA FOOTER (PATEN) ================= -->
     <footer>
         <div class="footer-container">
             <div class="footer-col">
-                <h4>Info CPNS & Pendaftaran</h4>
+                <h4>Info CPNS &amp; Pendaftaran</h4>
                 <ul>
                     <li><a href="cara-daftar-cpns-panduan-lengkap-sscasn">Cara Daftar CPNS SSCASN</a></li>
                     <li><a href="rincian-formasi-cpns-jurusan-paling-dicari">Rincian Formasi CPNS 2027</a></li>
@@ -495,7 +547,7 @@
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Panduan SKD & Strategi</h4>
+                <h4>Panduan SKD &amp; Strategi</h4>
                 <ul>
                     <li><a href="panduan-lengkap-lolos-skd-cpns">Panduan Lengkap Lolos SKD</a></li>
                     <li><a href="panduan-latihan-cat-cpns-terlengkap">Panduan Latihan Sistem CAT</a></li>
