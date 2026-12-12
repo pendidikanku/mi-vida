@@ -2,9 +2,9 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- ================= VERIFIKASI & ANALYTICS ================= -->
+    <!-- ================= VERIFIKASI & ANALYTICS (PATEN) ================= -->
     <meta name="google-site-verification" content="75ubCjiYygPqON9b7GRoJXlubSUXxWrpn52Il3S9M7U" />
     <meta name="msvalidate.01" content="DC56E95D067F86B7D99F9548AEA3F639" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-P72TBW9CTL"></script>
@@ -24,10 +24,10 @@
     
     <meta name="author" content="Mivida (Pendidikanku)">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <meta name="theme-color" content="#4f46e5">
+    <meta name="theme-color" content="#10b981">
     <link rel="canonical" href="https://mivida.id/blog/materi-tiu-cpns-lengkap">
     
-    <!-- ================= FAVICON ================= -->
+    <!-- ================= FAVICON (PATEN) ================= -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%236366f1'/><stop offset='100%' stop-color='%23a855f7'/></linearGradient></defs><rect width='100' height='100' rx='25' fill='url(%23g)'/><path d='M25 70 L25 40 C25 20 50 20 50 40 L50 70 M50 70 L50 40 C50 20 75 20 75 40 L75 70' fill='none' stroke='white' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/><circle cx='80' cy='20' r='6' fill='%23f59e0b'/></svg>">
     
     <!-- ================= OPEN GRAPH ================= -->
@@ -110,15 +110,24 @@
               "@type": "Answer",
               "text": "Sama sekali tidak diperbolehkan. Peserta dilarang membawa alat hitung, jam tangan, atau perangkat elektronik apa pun. Panitia BKN hanya akan menyediakan kertas buram (HVS kosong) dan pensil kayu untuk kamu mencoret-coret hitungan."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Dari sekian banyak materi TIU, tipe soal apa yang paling banyak keluar dan harus difokuskan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Soal cerita logika berhitung (kemampuan kuantitatif analitis), pencarian pola deret angka panjang, dan logika penarikan kesimpulan silogisme selalu mendominasi ujian TIU."
+            }
           }
         ]
       }
     ]
     </script>
 
+    <!-- ================= GOOGLE ADSENSE (PATEN) ================= -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2313737454653945" crossorigin="anonymous"></script>
     
-    <!-- ================= FONTS & CSS ================= -->
+    <!-- ================= FONTS & CSS (MASTER TEMPLATE PATEN) ================= -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
@@ -132,23 +141,24 @@
             --card-border: #e2e8f0;
             --text-main: #0f172a; 
             --text-muted: #475569;
-            --primary-gradient: linear-gradient(135deg, #4f46e5, #3730a3);
-            --cpns-color: #4f46e5;
+            --primary-gradient: linear-gradient(135deg, #10b981, #059669);
+            --cpns-color: #10b981;
             --saweria-color: #FA8C16;
             --shadow-soft: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
         }
 
-        /* ================= 1. RESET & KUNCI LAYAR ANTI-HORIZONTAL SCROLL ================= */
+        /* RESET & PROTEKSI ANTI-HORIZONTAL SCROLL */
         *, *::before, *::after { 
             box-sizing: border-box; 
             margin: 0; 
             padding: 0; 
         }
         
-        html, body { 
+        html { scroll-behavior: smooth; }
+        body { 
             width: 100%; 
             max-width: 100vw; 
-            overflow-x: hidden; /* MENGUNCI LAYAR AGAR TIDAK GOYANG */
+            overflow-x: hidden; 
             background-color: var(--bg-main); 
             color: var(--text-main); 
             font-family: 'Plus Jakarta Sans', sans-serif; 
@@ -158,31 +168,28 @@
             min-height: 100vh;
         }
 
-        /* ================= 2. PEMOTONG TEKS PANJANG (ANTI BLOWOUT) ================= */
         p, a, h1, h2, h3, h4, h5, h6, li, span, div, td, th { 
             overflow-wrap: break-word; 
             word-wrap: break-word; 
-            word-break: break-word; 
         }
         
-        /* PENGAMAN KODE MATEMATIKA AGAR TIDAK LEWAT BATAS HP */
         code, pre {
             white-space: pre-wrap;
-            word-break: break-all;
-            background: #f1f5f9;
-            padding: 2px 6px;
-            border-radius: 4px;
+            word-break: break-word;
+            background: #ecfdf5;
+            border: 1px solid #a7f3d0;
+            padding: 4px 10px;
+            border-radius: 6px;
             font-family: monospace;
-            color: #b91c1c;
+            font-size: 16px;
+            font-weight: 700;
+            color: #065f46;
+            display: inline-block;
+            margin: 4px 0;
         }
 
-        img, svg { 
-            max-width: 100%; 
-            height: auto; 
-            display: block; 
-        }
+        img, svg { max-width: 100%; height: auto; display: block; }
 
-        /* ================= 3. SISTEM CONTAINER UNIVERSAL (SEJAJAR 1200px) ================= */
         .container {
             width: 100%;
             max-width: 1200px;
@@ -196,14 +203,13 @@
         .floating-saweria:hover { transform: translateY(-5px); }
 
         /* HEADER */
-        header { position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(15px); border-bottom: 2px solid var(--cpns-color); box-shadow: 0 2px 10px rgba(0,0,0,0.02);}
-        .nav-container { display: flex; justify-content: space-between; align-items: center; padding-top: 15px; padding-bottom: 15px;}
+        header { position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(15px); border-bottom: 1px solid var(--card-border); box-shadow: 0 2px 10px rgba(0,0,0,0.02); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; padding-top: 15px; padding-bottom: 15px; }
         .nav-menu { display: flex; gap: 25px; list-style: none; }
         .nav-link { color: var(--text-main); text-decoration: none; font-size: 15px; font-weight: 700; padding: 10px 0px; transition: 0.3s; }
         .nav-link:hover { color: var(--cpns-color); }
         .menu-toggle { display: none; font-size: 24px; cursor: pointer; color: var(--text-main); padding: 5px; }
 
-        /* MAIN WRAPPER */
         main { flex: 1; width: 100%; }
 
         /* BLOG LAYOUT GRID */
@@ -215,112 +221,105 @@
             margin-top: 40px; 
             margin-bottom: 80px; 
         }
-        /* Mencegah CSS Grid Blowout dari elemen di dalamnya */
         .article-wrapper, aside { min-width: 0; width: 100%; }
         
         /* ARTICLE COMPONENTS */
         .article-header { margin-bottom: 40px; }
-        .article-badge { display: inline-block; background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 8px 18px; border-radius: 20px; font-weight: 800; font-size: 13px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.5px;}
-        .article-header h1 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; line-height: 1.25; margin-bottom: 20px; color: #0f172a; letter-spacing: -0.5px;}
+        .article-badge { display: inline-block; background: rgba(16, 185, 129, 0.1); color: #059669; padding: 8px 18px; border-radius: 20px; font-weight: 800; font-size: 13px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .article-header h1 { font-size: clamp(28px, 4vw, 44px); font-weight: 800; line-height: 1.25; margin-bottom: 20px; color: #0f172a; letter-spacing: -0.5px; }
         .article-meta { color: var(--text-muted); font-size: 14px; display: flex; align-items: center; gap: 12px; }
-        .author-avatar { width: 45px; height: 45px; background: var(--primary-gradient); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 18px; flex-shrink: 0;}
+        .author-avatar { width: 45px; height: 45px; background: var(--primary-gradient); border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 18px; flex-shrink: 0; }
 
-        .article-content { background: var(--bg-card); padding: 40px; border-radius: 24px; border: 1px solid var(--card-border); box-shadow: var(--shadow-soft); font-size: 17px; color: #334155; width: 100%; }
-        .article-content h2 { font-size: clamp(22px, 3vw, 26px); font-weight: 800; color: var(--text-main); margin: 45px 0 20px 0; border-bottom: 2px solid var(--card-border); padding-bottom: 12px; line-height: 1.4;}
-        .article-content h3 { font-size: clamp(19px, 2.5vw, 21px); font-weight: 700; color: var(--text-main); margin: 35px 0 15px 0; line-height: 1.4;}
+        .article-content { background: var(--bg-card); padding: 45px; border-radius: 24px; border: 1px solid var(--card-border); box-shadow: var(--shadow-soft); font-size: 17.5px; color: #334155; width: 100%; }
+        .article-content h2 { font-size: clamp(22px, 3vw, 26px); font-weight: 800; color: var(--text-main); margin: 45px 0 20px 0; border-bottom: 2px solid var(--card-border); padding-bottom: 12px; line-height: 1.4; scroll-margin-top: 90px; }
+        .article-content h3 { font-size: clamp(19px, 2.5vw, 21px); font-weight: 700; color: var(--text-main); margin: 35px 0 15px 0; line-height: 1.4; }
         .article-content p { margin-bottom: 22px; }
         .article-content ul, .article-content ol { margin-bottom: 25px; padding-left: 22px; }
         .article-content li { margin-bottom: 12px; }
         .article-content strong { color: var(--text-main); font-weight: 800; }
         
         .article-image-container { margin: 35px 0; text-align: center; }
-        .article-image-container img { width: 100%; border-radius: 16px; box-shadow: var(--shadow-soft); border: 1px solid var(--card-border); background: #f1f5f9; min-height: 200px;}
-        .article-image-caption { font-size: 14.5px; color: var(--text-muted); margin-top: 15px; font-style: italic; font-weight: 600;}
-        
-        /* CSS TABEL RESPONSIVE SEMPURNA AGAR ANTI GESER DI HP */
-        .table-wrapper { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 30px 0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.02); border: 1px solid var(--card-border); display: block;}
-        table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 0; min-width: 500px; } 
-        th, td { border-bottom: 1px solid var(--card-border); border-right: 1px solid var(--card-border); padding: 16px; text-align: left; vertical-align: top;}
-        th:last-child, td:last-child { border-right: none; }
-        tr:last-child td { border-bottom: none; }
-        th { background: #eef2ff; font-weight: 800; color: #4338ca; }
-        tr:nth-child(even) { background: #f8fafc; }
+        .article-image-container img { width: 100%; border-radius: 16px; box-shadow: var(--shadow-soft); border: 1px solid var(--card-border); background: #f1f5f9; min-height: 200px; }
+        .article-image-caption { font-size: 14.5px; color: var(--text-muted); margin-top: 15px; font-style: italic; font-weight: 600; }
         
         /* KOTAK KONTEN (BOXES) */
-        .highlight-box { background: #f8fafc; border-left: 5px solid #6366f1; padding: 25px; border-radius: 0 12px 12px 0; margin: 30px 0; font-size: 17px; box-shadow: 0 4px 6px rgba(99, 102, 241, 0.05);}
+        .highlight-box { background: #ecfdf5; border-left: 5px solid #10b981; padding: 25px; border-radius: 0 12px 12px 0; margin: 30px 0; font-size: 17px; color: #064e3b; box-shadow: 0 4px 6px rgba(16, 185, 129, 0.05); }
         .tips-box { background: #fffbeb; border-left: 5px solid #f59e0b; padding: 25px; border-radius: 0 12px 12px 0; margin: 30px 0; }
-        .tips-box h4 { margin-top: 0; color: #b45309; font-size: 18px; margin-bottom: 10px; line-height: 1.4;}
+        .tips-box h4 { margin-top: 0; color: #b45309; font-size: 18px; margin-bottom: 10px; line-height: 1.4; }
+
+        /* Affiliate & Monetization Box */
+        .affiliate-box { background: linear-gradient(to right, #ecfdf5, #ffffff); border: 2px solid #a7f3d0; border-radius: 16px; padding: 25px; margin: 35px 0; display: flex; flex-direction: column; gap: 15px; }
+        .affiliate-badge { display: inline-block; background: #f59e0b; color: #ffffff; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 6px; text-transform: uppercase; width: fit-content; }
+        .affiliate-box h4 { margin: 0; font-size: 19px; color: #0f172a; }
+        .affiliate-box p { margin: 0; font-size: 15.5px; color: #475569; }
+        .affiliate-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 5px; }
+        .aff-btn-primary { background: #10b981; color: #ffffff !important; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none !important; transition: 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+        .aff-btn-primary:hover { background: #059669; transform: translateY(-2px); }
+        .aff-btn-secondary { background: #ffffff; color: #065f46 !important; border: 1.5px solid #10b981; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none !important; transition: 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+        .aff-btn-secondary:hover { background: #ecfdf5; }
 
         a.internal-link { color: var(--cpns-color); font-weight: 700; text-decoration: none; border-bottom: 1px dashed var(--cpns-color); transition: 0.2s; display: inline; }
-        a.internal-link:hover { border-bottom-style: solid; color: #3730a3; }
+        a.internal-link:hover { border-bottom-style: solid; color: #059669; }
 
-        .cta-box { background: var(--primary-gradient); padding: 45px; border-radius: 20px; color: white; text-align: center; margin: 50px 0; box-shadow: 0 15px 30px rgba(79, 70, 229, 0.2); }
-        .cta-box h3 { color: white !important; margin-top: 0; font-size: clamp(22px, 3vw, 28px); border: none; padding: 0; line-height: 1.3;}
-        .cta-box p { color: #e0e7ff; font-size: 17px; margin-top: 15px;}
-        .cta-btn { display: inline-block; background: white; color: #4f46e5 !important; padding: 16px 36px; border-radius: 12px; font-weight: 800; text-decoration: none !important; border: none !important; margin-top: 20px; transition: 0.3s; font-size: 16px; text-transform: uppercase; letter-spacing: 0.5px;}
+        /* CTA Box (Tryout + VIP Bundle) */
+        .cta-box { background: var(--primary-gradient); padding: 45px; border-radius: 20px; color: white; text-align: center; margin: 50px 0; box-shadow: 0 15px 30px rgba(16, 185, 129, 0.2); }
+        .cta-box h3 { color: white !important; margin-top: 0; font-size: clamp(22px, 3vw, 28px); border: none; padding: 0; line-height: 1.3; }
+        .cta-box p { color: #ecfdf5; font-size: 17.5px; margin-top: 15px; }
+        .cta-btn-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 25px; }
+        .cta-btn { display: inline-block; background: white; color: #059669 !important; padding: 16px 32px; border-radius: 12px; font-weight: 800; text-decoration: none !important; border: none !important; transition: 0.3s; font-size: 16px; text-transform: uppercase; letter-spacing: 0.5px; }
         .cta-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+        .cta-btn-vip { display: inline-block; background: #f59e0b; color: #ffffff !important; padding: 16px 32px; border-radius: 12px; font-weight: 800; text-decoration: none !important; border: none !important; transition: 0.3s; font-size: 16px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .cta-btn-vip:hover { background: #d97706; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
 
         /* SIDEBAR */
         .sidebar { position: sticky; top: 100px; }
         .toc { background: var(--bg-card); padding: 30px; border-radius: 20px; border: 1px solid var(--card-border); box-shadow: var(--shadow-soft); margin-bottom: 30px; }
-        .toc h3 { font-size: 19px; font-weight: 800; margin-bottom: 15px; color: var(--text-main); border-bottom: 2px solid var(--card-border); padding-bottom: 12px;}
+        .toc h3 { font-size: 19px; font-weight: 800; margin-bottom: 15px; color: var(--text-main); border-bottom: 2px solid var(--card-border); padding-bottom: 12px; }
         .toc ul { list-style: none; padding: 0; }
         .toc li { margin-bottom: 14px; font-size: 15px; }
         .toc a { color: var(--text-muted); text-decoration: none; border: none; transition: 0.2s; display: block; line-height: 1.5; font-weight: 600; }
         .toc a:hover { color: var(--cpns-color); transform: translateX(5px); }
 
-        .internal-links-box { background: #e0e7ff; padding: 30px; border-radius: 16px; border: 1px solid var(--card-border); margin-top: 50px;}
-        .internal-links-box h3 { margin-top: 0; font-size: 20px; color: #0f172a; border: none; padding: 0; line-height: 1.4;}
+        .internal-links-box { background: #ecfdf5; padding: 30px; border-radius: 16px; border: 1px solid var(--card-border); margin-top: 50px; }
+        .internal-links-box h3 { margin-top: 0; font-size: 20px; color: #0f172a; border: none; padding: 0; line-height: 1.4; }
         .internal-links-box ul { list-style: none; padding-left: 0; }
-        .internal-links-box li { margin-bottom: 12px; display: flex; align-items: flex-start;}
-        .internal-links-box li::before { content: "\f101"; font-family: "Font Awesome 6 Free"; font-weight: 900; color: #4f46e5; margin-right: 12px; font-size: 14px; margin-top: 4px; flex-shrink: 0;}
+        .internal-links-box li { margin-bottom: 12px; display: flex; align-items: flex-start; }
+        .internal-links-box li::before { content: "\f101"; font-family: "Font Awesome 6 Free"; font-weight: 900; color: #10b981; margin-right: 12px; font-size: 14px; margin-top: 4px; flex-shrink: 0; }
 
         .faq-section { margin-top: 50px; }
         .faq-item { border-bottom: 1px solid var(--card-border); padding: 25px 0; }
-        .faq-item h3 { margin: 0 0 12px 0; font-size: 19px; color: #0f172a; border: none; padding: 0; line-height: 1.4;}
-        .faq-item p { margin: 0; color: #475569; font-size: 16px; line-height: 1.7;}
+        .faq-item h3 { margin: 0 0 12px 0; font-size: 19px; color: #0f172a; border: none; padding: 0; line-height: 1.4; }
+        .faq-item p { margin: 0; color: #475569; font-size: 16.5px; line-height: 1.7; }
 
-        /* ================= FOOTER SEJAJAR 1200PX ================= */
-        footer { background: var(--bg-card); color: var(--text-muted); font-size: 14px; border-top: 1px solid var(--card-border); margin-top: 50px; padding-top: 60px; padding-bottom: 20px; width: 100%;}
+        /* ================= FOOTER PATEN ================= */
+        footer { background: var(--bg-card); color: var(--text-muted); font-size: 14px; border-top: 1px solid var(--card-border); margin-top: 50px; padding-top: 60px; padding-bottom: 20px; width: 100%; }
         .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-bottom: 40px; text-align: left; }
         .footer-col h4 { font-size: 16px; font-weight: 800; color: var(--text-main); margin-bottom: 20px; position: relative; padding-bottom: 10px; }
         .footer-col h4::after { content: ''; position: absolute; left: 0; bottom: 0; width: 40px; height: 3px; background: var(--cpns-color); border-radius: 2px; }
-        .footer-col ul { list-style: none; padding: 0; margin: 0;}
+        .footer-col ul { list-style: none; padding: 0; margin: 0; }
         .footer-col ul li { margin-bottom: 12px; }
         .footer-col ul li a { color: var(--text-muted); text-decoration: none; font-size: 14px; transition: 0.3s ease; font-weight: 500; display: inline-flex; align-items: flex-start; gap: 8px; }
-        .footer-col ul li a::before { content: '\f105'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 12px; color: var(--cpns-color); opacity: 0.5; transition: 0.3s; margin-top: 3px;}
+        .footer-col ul li a::before { content: '\f105'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 12px; color: var(--cpns-color); opacity: 0.5; transition: 0.3s; margin-top: 3px; }
         .footer-col ul li a:hover { color: var(--cpns-color); }
         .footer-col ul li a:hover::before { opacity: 1; transform: translateX(3px); }
         
-        .footer-bottom { text-align: center; padding-top: 25px; border-top: 1px solid var(--card-border); color: var(--text-muted); font-size: 13px; font-weight: 600; display: flex; flex-direction: column; gap: 10px; align-items: center;}
-        .footer-links-inline { display: flex; gap: 20px; justify-content: center; margin-bottom: 10px; flex-wrap: wrap;}
-        .footer-links-inline a { color: var(--text-muted); text-decoration: none; transition: 0.2s;}
-        .footer-links-inline a:hover { color: var(--cpns-color);}
+        .footer-bottom { text-align: center; padding-top: 25px; border-top: 1px solid var(--card-border); color: var(--text-muted); font-size: 13px; font-weight: 600; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+        .footer-links-inline { display: flex; gap: 20px; justify-content: center; margin-bottom: 10px; flex-wrap: wrap; }
+        .footer-links-inline a { color: var(--text-muted); text-decoration: none; transition: 0.2s; }
+        .footer-links-inline a:hover { color: var(--cpns-color); }
 
-        /* ================= MEDIA QUERIES (RESPONSIVITAS SEMPURNA) ================= */
         @media (max-width: 992px) { 
-            /* Mengubah Grid menjadi Flex Column agar sejajar vertikal 100% di Tablet/HP */
-            .blog-layout { 
-                display: flex; 
-                flex-direction: column; 
-                width: 100%;
-            } 
-            .sidebar { position: static; order: -1; margin-bottom: 30px; width: 100%;} 
+            .blog-layout { display: flex; flex-direction: column; width: 100%; } 
+            .sidebar { position: static; order: -1; margin-bottom: 30px; width: 100%; } 
         }
 
         @media (max-width: 768px) {
-            .nav-menu { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: #fff; border-bottom: 1px solid var(--card-border); flex-direction: column; padding: 20px; gap: 15px; box-shadow: var(--shadow-soft);}
+            .nav-menu { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: #fff; border-bottom: 1px solid var(--card-border); flex-direction: column; padding: 20px; gap: 15px; box-shadow: var(--shadow-soft); }
             .nav-menu.active { display: flex; }
             .menu-toggle { display: block; }
-            
-            /* Pengecilan jarak & perlindungan agar tidak robek di HP */
-            .article-content { padding: 30px 20px; font-size: 16px; width: 100%;} 
+            .article-content { padding: 30px 20px; font-size: 16px; width: 100%; } 
             .article-header h1 { font-size: 26px; }
-            table { font-size: 14px; min-width: 400px; }
-            th, td { padding: 12px; }
-            
-            /* Penyesuaian tombol Traktir Kopi di layar kecil */
-            .floating-saweria { bottom: 20px; right: 20px; padding: 10px 18px; font-size: 13px;}
+            .floating-saweria { bottom: 20px; right: 20px; padding: 10px 18px; font-size: 13px; }
         }
     </style>
 </head>
@@ -331,15 +330,15 @@
         <i class="fa-solid fa-mug-hot" aria-hidden="true"></i> Traktir Kopi
     </a>
 
+    <!-- ================= HEADER PATEN ================= -->
     <header>
-        <!-- Menggunakan class "container" agar sejajar 1200px -->
         <div class="container nav-container">
             <a href="/" class="logo" style="display: flex; align-items: center; text-decoration: none;" aria-label="Beranda Mivida">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 150" width="140" height="45" aria-hidden="true">
                   <defs>
                     <linearGradient id="mvGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stop-color="#3b82f6" />
-                      <stop offset="100%" stop-color="#1e3a8a" />
+                      <stop offset="0%" stop-color="#10b981" />
+                      <stop offset="100%" stop-color="#059669" />
                     </linearGradient>
                   </defs>
                   <g transform="translate(15, 25)">
@@ -354,7 +353,7 @@
             <i class="fa-solid fa-bars menu-toggle" id="menuToggle" aria-label="Buka navigasi menu" role="button" tabindex="0"></i>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="/#skd" class="nav-link">SKD</a></li>
-                <li><a href="/#tkd" class="nav-link">TKD & AKHLAK</a></li>
+                <li><a href="/#tkd" class="nav-link">TKD &amp; AKHLAK</a></li>
                 <li><a href="/#snbt" class="nav-link">SNBT</a></li>
                 <li><a href="/blog/" class="nav-link">Jurnal Edukasi</a></li>
             </ul>
@@ -362,14 +361,13 @@
     </header>
 
     <main>
-        <!-- Menggunakan class "container" agar konten artikel sejajar 1200px dengan Header & Footer -->
         <div class="container blog-layout">
             
             <div class="article-wrapper">
                 <article>
                     <div class="article-header">
                         <span class="article-badge"><i class="fa-solid fa-calculator"></i> Bedah Materi TIU</span>
-                        <h1>Bedah Tuntas Materi TIU CPNS 2027: Rumus Cepat & Cara Jawab Kurang dari 40 Detik</h1>
+                        <h1>Bedah Tuntas Materi TIU CPNS 2027: Rumus Cepat &amp; Cara Jawab Kurang dari 40 Detik</h1>
                         <div class="article-meta">
                             <div class="author-avatar">MV</div>
                             <div>
@@ -403,7 +401,7 @@
                             <li><strong>Kemampuan Figural:</strong> Mengukur penalaran imajinasi spasial dan rotasi bentuk melalui serangkaian gambar tak beraturan di layar.</li>
                         </ul>
 
-                        <h2 id="materi-verbal">2. Bedah Kemampuan Verbal (Analogi, Silogisme & Penalaran Analitis)</h2>
+                        <h2 id="materi-verbal">2. Bedah Kemampuan Verbal (Analogi, Silogisme &amp; Penalaran Analitis)</h2>
                         <p>Bagian ini sangat rentan menjadi jebakan maut bagi peserta yang suka membaca terburu-buru atau menggunakan "asumsi perasaan pribadi" alih-alih menggunakan pendekatan logika formal dalam <strong>latihan soal cpns</strong>.</p>
                         
                         <h3>A. Analogi (Padanan Hubungan Kata)</h3>
@@ -415,7 +413,7 @@
                         <div class="tips-box">
                             <h4><i class="fa-solid fa-scale-balanced"></i> Hukum Mutlak Silogisme:</h4>
                             <p>1. Jika salah satu premis menggunakan kata <strong>"Sebagian / Ada / Beberapa"</strong>, maka kesimpulan akhirnya WAJIB MENGANDUNG kata tersebut. (Artinya, opsi jawaban yang diawali kata "Semua" bisa langsung kamu eliminasi dan gugurkan).<br>
-                            2. Jika premisnya berbentuk <strong>Positif dan Negatif</strong> (mengandung kata <em>tidak/bukan</em>), maka kesimpulannya wajib bernilai Negatif.<br>
+2. Jika premisnya berbentuk <strong>Positif dan Negatif</strong> (mengandung kata <em>tidak/bukan</em>), maka kesimpulannya wajib bernilai Negatif.<br>
                             <em>Berdasarkan contoh hukum di atas, jawabannya dapat dipastikan: "Sebagian karyawan memakai dasi dan jas."</em></p>
                         </div>
 
@@ -423,19 +421,30 @@
                         <p>Tipe soal ini memuat narasi yang panjang dan berbelit, misalnya: <em>"Andi duduk di sebelah Budi, Cici tidak mau duduk di dekat Budi, Dedi berada di ujung meja..."</em> <br>
                         <strong>🔥 Trik Cepat Pengerjaan:</strong> Jangan pernah mencoba membayangkan posisinya hanya dengan mengawang-awang di dalam otak! Saat mulai membaca <strong>soal tes cpns</strong>, tanganmu harus secara refleks bergerak membuat coretan urutan (garis lurus vertikal/horizontal) atau gambar meja bundar di kertas buram yang disediakan panitia. Eliminasi opsi jawaban secara bertahap setiap kali kamu selesai membaca satu syarat posisi di naskah soal.</p>
 
+                        <!-- SLOT MONETISASI 1: AFILIASI KONTEKSTUAL -->
+                        <div class="affiliate-box">
+                            <span class="affiliate-badge"><i class="fa-solid fa-star"></i> Rekomendasi Pelengkap Belajar</span>
+                            <h4>Butuh Buku Modul Rumus Cepat TIU &amp; Bank Soal HOTS?</h4>
+                            <p>Pertajam kecepatan berhitung dan penalaran logika analitismu dengan buku panduan trik cepat TIU edisi terbaru atau kelas bimbel khusus SKD.</p>
+                            <div class="affiliate-actions">
+                                <a href="#LINK_AFILIASI_BUKU_TIU" target="_blank" rel="noopener sponsored" class="aff-btn-primary"><i class="fa-solid fa-book"></i> Cek Buku Rumus Cepat TIU</a>
+                                <a href="#LINK_AFILIASI_BIMBEL" target="_blank" rel="noopener sponsored" class="aff-btn-secondary"><i class="fa-solid fa-graduation-cap"></i> Promo Bimbel SKD</a>
+                            </div>
+                        </div>
+
                         <h2 id="materi-numerik">3. Rahasia Kemampuan Numerik (Stop Ngitung Manual!)</h2>
                         <p>Ini dia rahasia terbesar yang selalu ditekankan oleh para mentor kawakan: <strong>Soal TIU Numerik diciptakan BUKAN untuk dihitung secara manual sampai angka desimal terkecil!</strong> Akan selalu ada celah jalan pintas penyederhanaan yang sengaja disembunyikan oleh si pembuat soal. Menguasai trik ini adalah jalan tol agar kamu lolos <a href="/blog/passing-grade-cpns-nilai-ambang-batas" class="internal-link">passing grade nilai ambang batas CPNS</a>.</p>
                         
-                        <h3>A. Berhitung Cepat & Pecahan Desimal</h3>
+                        <h3>A. Berhitung Cepat &amp; Pecahan Desimal</h3>
                         <p>Jika kamu melihat soal matematika yang menakutkan seperti: <br><code>345,67 + 123,45 + 89,12 = ?</code><br> Jangan pernah membuang waktumu untuk menyusun angka tersebut ke bawah dan menghitungnya dari awal! <br>
                         Gunakan <strong>Trik Ekor Angka (Digit Terakhir)</strong>. Cukup jumlahkan saja angka yang letaknya paling belakang: <code>7 + 5 + 2 = 14</code> (berarti hasil akhirnya pasti berakhiran angka 4). Langsung lirik opsi jawaban A sampai E di monitor <strong>cat bkn go id simulasi</strong>. Jika ternyata hanya ada satu opsi yang berakhiran angka 4, langsung sikat opsi tersebut! Boom! Kamu baru saja menghemat waktumu sebanyak 40 detik.</p>
 
                         <h3>B. Deret Angka (Seni Menemukan Pola)</h3>
                         <p>Polanya tidak akan sesederhana selalu berurutan maju 1 langkah. <br>
                         <strong>🔥 Trik Cepat Pemetaan Deret:</strong> <br>
-                        - Jika deretan angkanya naik atau turun secara perlahan, itu dapat dipastikan merupakan operasi <strong>Penjumlahan atau Pengurangan</strong>.<br>
-                        - Jika angkanya tiba-tiba meledak naik dengan jarak yang sangat drastis, itu pasti menggunakan operasi <strong>Perkalian atau Pangkat</strong>.<br>
-                        - Selalu cek pola loncat 1 angka terlebih dahulu. Jika menemui jalan buntu, cobalah pola loncat 2 angka. Jangan lupakan pola <em>Fibonacci</em> yang melegenda (angka selanjutnya adalah hasil penjumlahan dari 2 angka sebelumnya).</p>
+- Jika deretan angkanya naik atau turun secara perlahan, itu dapat dipastikan merupakan operasi <strong>Penjumlahan atau Pengurangan</strong>.<br>
+- Jika angkanya tiba-tiba meledak naik dengan jarak yang sangat drastis, itu pasti menggunakan operasi <strong>Perkalian atau Pangkat</strong>.<br>
+- Selalu cek pola loncat 1 angka terlebih dahulu. Jika menemui jalan buntu, cobalah pola loncat 2 angka. Jangan lupakan pola <em>Fibonacci</em> yang melegenda (angka selanjutnya adalah hasil penjumlahan dari 2 angka sebelumnya).</p>
 
                         <h3>C. Soal Cerita Perbandingan Kuantitatif</h3>
                         <p>Pahami fondasi perbedaan mendasar dari dua jenis perbandingan ini agar kamu tidak salah memasukkan rumus ke kertas buram saat <strong>tryout cpns online gratis</strong>:</p>
@@ -452,7 +461,7 @@
                             <strong>🔥 Trik Eliminasi Visual:</strong> Jangan pernah mencoba melihat gambar secara utuh sekaligus! Fokuskan matamu hanya pada SATU elemen kecil di dalam gambar (misalnya: perhatikan kemana arah bergeraknya panah hitam kecil saja). "Oh, panahnya ternyata berputar 90 derajat searah jarum jam". Setelah paham, langsung eliminasi dan buang opsi jawaban yang arah panahnya salah. Setelah opsi mengerucut, baru cek elemen bentuk kedua pada sisa opsi yang masih ada.</li>
                         </ul>
 
-                        <h2 id="aturan-40-detik">5. Aturan Emas 40 Detik & Disiplin Manajemen Waktu</h2>
+                        <h2 id="aturan-40-detik">5. Aturan Emas 40 Detik &amp; Disiplin Manajemen Waktu</h2>
                         <p>Di medan pertempuran SKD sesungguhnya di gedung BKN, musuh terbesarmu bukanlah tingkat kesulitan kerumitan soal, melainkan <strong>tekanan waktu ujian yang kejam</strong>. Aturan paling sakral saat mengerjakan arena TIU (yang mana aturan ini juga sangat berlaku saat kamu <a href="/blog/tembus-twk-cpns-hots" class="internal-link">mengerjakan jebakan soal TWK HOTS</a>) adalah <em>The 40 Seconds Rule</em>.</p>
                         
                         <p>Jika kamu menatap sebuah soal Numerik selama 40 detik dan kamu belum juga menemukan "celah rumus" atau polanya, <strong>tinggalkan soal itu detik itu juga!</strong> Jangan biarkan egomu membisikkan <em>"Tanggung ah, sedikit lagi ketemu nih hasil hitungannya."</em></p>
@@ -462,10 +471,14 @@
                         <h2 id="kesimpulan">Kesimpulan: Eksekusi Adalah Kunci</h2>
                         <p>Berhasil menaklukkan materi TIU membutuhkan kombinasi presisi antara penguasaan trik rumus cepat jalan pintas dan jam terbang <strong>latihan tes cpns</strong> yang sangat konsisten. Semakin sering kamu membiasakan diri berhadapan dengan variasi soal <strong>try out skd gratis</strong>, otakmu akan membangun koneksi saraf (<em>muscle memory</em>) yang mampu mengenali pola deret angka, kelemahan pernyataan silogisme, dan putaran rotasi figural secara otomatis tanpa perlu berpikir terlalu panjang.</p>
                         
+                        <!-- SLOT MONETISASI 2: CTA TRYOUT GRATIS & PAKET VIP -->
                         <div class="cta-box">
                             <h3>Saatnya Menguji Daya Tahan dan Rumus Cepatmu!</h3>
                             <p>Mengerti teorinya saja tidak akan membawamu ke mana-mana! Sekarang saatnya menguji kecepatan jari dan kepekaan logikamu. Kerjakan <strong>kumpulan soal cpns pdf</strong> dan uji ketahananmu di platform <strong>Simulasi CAT Terpadu</strong> dari Mivida. Latih refleks bawah sadarmu dan buktikan bahwa desakan <em>timer</em> ujian tidak akan lagi mampu membuatmu panik!</p>
-                            <a href="/kuis.html?module=cpns1" class="cta-btn"><i class="fa-solid fa-gamepad"></i> Mulai Simulasi Latihan TIU Sekarang</a>
+                            <div class="cta-btn-group">
+                                <a href="/kuis.html?module=cpns1" class="cta-btn"><i class="fa-solid fa-gamepad"></i> Mulai Simulasi Latihan TIU</a>
+                                <a href="#LINK_PRODUK_VIP_LYNK_MAYAR" target="_blank" rel="noopener" class="cta-btn-vip"><i class="fa-solid fa-crown"></i> Akses VIP 7 Paket + E-Book</a>
+                            </div>
                         </div>
 
                         <div class="internal-links-box">
@@ -473,14 +486,14 @@
                             <p style="margin-bottom: 15px; color: #475569; font-size: 16px;">Amankan pijakan suksesmu dengan menamatkan literasi strategis khusus persiapan ASN berikut ini:</p>
                             <ul>
                                 <li><a href="/blog/cara-daftar-cpns-panduan-lengkap-sscasn" class="internal-link">Panduan Anti-Gagal Cara Daftar CPNS di Portal SSCASN</a></li>
-                                <li><a href="/blog/jadwal-cpns-pendaftaran-dan-timeline-lengkap" class="internal-link">Bocoran Update Jadwal Pendaftaran & Timeline Fase CPNS 2027</a></li>
+                                <li><a href="/blog/jadwal-cpns-pendaftaran-dan-timeline-lengkap" class="internal-link">Bocoran Update Jadwal Pendaftaran &amp; Timeline Fase CPNS 2027</a></li>
                                 <li><a href="/blog/kisi-kisi-cpns-materi-twk-tiu-tkp-terbaru" class="internal-link">Bedah Terperinci Kisi-kisi Materi TWK, TIU, dan TKP Terbaru BKN</a></li>
                                 <li><a href="/blog/panduan-latihan-cat-cpns-terlengkap" class="internal-link">Panduan Terlengkap Memaksimalkan Simulasi Latihan CAT CPNS</a></li>
-                                <li><a href="/blog/passing-grade-cpns-nilai-ambang-batas" class="internal-link">Aturan Mutlak Passing Grade & Nilai Ambang Batas Kelulusan</a></li>
+                                <li><a href="/blog/passing-grade-cpns-nilai-ambang-batas" class="internal-link">Aturan Mutlak Passing Grade &amp; Nilai Ambang Batas Kelulusan</a></li>
                                 <li><a href="/blog/rahasia-skor-maksimal-tkp-cpns" class="internal-link">Membongkar Rahasia Meraih Skor Maksimal Poin 5 di Ujian TKP</a></li>
-                                <li><a href="/blog/rincian-formasi-cpns-jurusan-paling-dicari" class="internal-link">Analisis Rincian Formasi CPNS & Jurusan Kuliah Paling Diincar</a></li>
+                                <li><a href="/blog/rincian-formasi-cpns-jurusan-paling-dicari" class="internal-link">Analisis Rincian Formasi CPNS &amp; Jurusan Kuliah Paling Diincar</a></li>
                                 <li><a href="/blog/tembus-twk-cpns-hots" class="internal-link">Strategi Eksekusi Cepat Menjawab Soal TWK Tipe Analisis HOTS</a></li>
-                                <li><a href="/blog/panduan-lengkap-lolos-skd-cpns" class="internal-link">Roadmap & Panduan Utama Menembus Lolos Ujian SKD CPNS 2027</a></li>
+                                <li><a href="/blog/panduan-lengkap-lolos-skd-cpns" class="internal-link">Roadmap &amp; Panduan Utama Menembus Lolos Ujian SKD CPNS 2027</a></li>
                             </ul>
                         </div>
 
@@ -488,7 +501,7 @@
                         
                         <div class="faq-item">
                             <h3>1. Berapakah syarat minimal passing grade agar saya dinyatakan aman di materi TIU?</h3>
-                            <p>Berdasarkan ketetapan regulasi terbaru dari Kemenpan-RB, nilai ambang batas (passing grade) spesifik untuk TIU pada jalur formasi umum umumnya selalu dipatok di angka <strong>80 poin</strong>. Secara peritungan poin (+5 untuk jawaban benar), itu berarti kamu wajib menjawab minimal 16 soal dengan benar dari total keseluruhan 35 soal TIU yang diujikan.</p>
+                            <p>Berdasarkan ketetapan regulasi terbaru dari Kemenpan-RB, nilai ambang batas (passing grade) spesifik untuk TIU pada jalur formasi umum umumnya selalu dipatok di angka <strong>80 poin</strong>. Secara perhitungan poin (+5 untuk jawaban benar), itu berarti kamu wajib menjawab minimal 16 soal dengan benar dari total keseluruhan 35 soal TIU yang diujikan.</p>
                         </div>
                         
                         <div class="faq-item">
@@ -505,25 +518,26 @@
                 </article>
             </div>
             
+            <!-- ================= SIDEBAR STICKY ================= -->
             <aside class="sidebar">
                 <div class="toc">
                     <h3><i class="fa-solid fa-list-ul"></i> Navigasi Materi TIU</h3>
                     <ul>
                         <li><a href="#kisi-kisi-tiu">1. Kisi-kisi Resmi BKN</a></li>
-                        <li><a href="#materi-verbal">2. Verbal (Silogisme & Analogi)</a></li>
+                        <li><a href="#materi-verbal">2. Verbal (Silogisme &amp; Analogi)</a></li>
                         <li><a href="#materi-numerik">3. Numerik (Hitung Trik Cepat)</a></li>
                         <li><a href="#materi-figural">4. Figural (Imajinasi Rotasi)</a></li>
                         <li><a href="#aturan-40-detik">5. Aturan Emas Waktu 40 Detik</a></li>
-                        <li><a href="#kesimpulan">Kesimpulan & Evaluasi Latihan</a></li>
+                        <li><a href="#kesimpulan">Kesimpulan &amp; Evaluasi Latihan</a></li>
                         <li><a href="#faq">FAQ Ujian TIU CPNS</a></li>
                     </ul>
                 </div>
                 
-                <div class="toc" style="margin-top: 25px; background: #e0e7ff; border-color: #4f46e5;">
-                    <h3 style="color: #3730a3; border-bottom-color: #c7d2fe;"><i class="fa-solid fa-link"></i> Artikel Pilihan</h3>
+                <div class="toc" style="margin-top: 25px; background: #ecfdf5; border-color: #10b981;">
+                    <h3 style="color: #064e3b; border-bottom-color: #a7f3d0;"><i class="fa-solid fa-link"></i> Artikel Pilihan</h3>
                     <ul>
-                        <li><a href="/blog/panduan-lengkap-lolos-skd-cpns" style="color: #4f46e5; font-weight: 600; margin-bottom: 10px; display: block;">➔ Panduan Utama Lolos SKD</a></li>
-                        <li><a href="/blog/rahasia-skor-maksimal-tkp-cpns" style="color: #4f46e5; font-weight: 600; margin-bottom: 10px; display: block;">➔ Rahasia Bidik Skor 5 TKP</a></li>
+                        <li><a href="/blog/panduan-lengkap-lolos-skd-cpns" style="color: #10b981; font-weight: 700; margin-bottom: 10px; display: block;">➔ Panduan Utama Lolos SKD</a></li>
+                        <li><a href="/blog/rahasia-skor-maksimal-tkp-cpns" style="color: #10b981; font-weight: 700; margin-bottom: 10px; display: block;">➔ Rahasia Bidik Skor 5 TKP</a></li>
                     </ul>
                 </div>
             </aside>
@@ -531,11 +545,11 @@
         </div>
     </main>
 
+    <!-- ================= MEGA FOOTER (PATEN) ================= -->
     <footer>
-        <!-- Menggunakan class "container" agar sejajar 1200px -->
         <div class="container footer-grid">
             <div class="footer-col">
-                <h4>Info CPNS & Pendaftaran</h4>
+                <h4>Info CPNS &amp; Pendaftaran</h4>
                 <ul>
                     <li><a href="/blog/cara-daftar-cpns-panduan-lengkap-sscasn">Cara Daftar CPNS SSCASN</a></li>
                     <li><a href="/blog/rincian-formasi-cpns-jurusan-paling-dicari">Rincian Formasi CPNS 2027</a></li>
@@ -544,7 +558,7 @@
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Panduan SKD & Strategi</h4>
+                <h4>Panduan SKD &amp; Strategi</h4>
                 <ul>
                     <li><a href="/blog/panduan-lengkap-lolos-skd-cpns">Panduan Lengkap Lolos SKD</a></li>
                     <li><a href="/blog/panduan-latihan-cat-cpns-terlengkap">Panduan Latihan Sistem CAT</a></li>
@@ -561,7 +575,6 @@
             </div>
         </div>
         
-        <!-- Menggunakan class "container" agar sejajar 1200px -->
         <div class="container footer-bottom">
             <div class="footer-links-inline">
                 <a href="/tentang-kami">Tentang Kami</a>
