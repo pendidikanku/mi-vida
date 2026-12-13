@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- ================= VERIFIKASI & ANALYTICS ================= -->
     <meta name="google-site-verification" content="75ubCjiYygPqON9b7GRoJXlubSUXxWrpn52Il3S9M7U" />
@@ -39,6 +39,7 @@
     <meta property="og:description" content="Platform try out cpns online gratis dan simulasi cat interaktif dari Mivida (Pendidikanku). Raih skor SKD tertinggi Anda hari ini!">
     <meta property="og:site_name" content="Mivida (Pendidikanku)">
     <meta property="og:image" content="https://mivida.id/images/hero-cpns.jpg">
+    <meta name="twitter:card" content="summary_large_image">
 
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2313737454653945" crossorigin="anonymous"></script>
     
@@ -60,18 +61,20 @@
             --saweria-color: #FA8C16;
         }
 
-        /* RESET & ANTI-BLOWOUT */
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+        /* RESET & ANTI-BLOWOUT (FIXED SELECTOR) */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
         input, textarea { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
+        html { scroll-behavior: smooth; }
         
-        body { background-color: var(--bg-main); color: var(--text-main); overflow-x: hidden; line-height: 1.6; }
+        body { width: 100%; max-width: 100vw; background-color: var(--bg-main); color: var(--text-main); overflow-x: hidden; line-height: 1.6; }
         p, a, h1, h2, h3, h4, h5, h6, li, span, div { overflow-wrap: break-word; word-wrap: break-word; }
+        img, svg { max-width: 100%; height: auto; display: block; }
         
         .aurora { position: fixed; width: 40vw; height: 40vw; border-radius: 50%; background: var(--primary-gradient); filter: blur(150px); opacity: 0.1; z-index: -1; pointer-events: none; }
         .orb-1 { top: -10%; left: -10%; } .orb-2 { bottom: -10%; right: -10%; }
 
         /* HEADER */
-        header { position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.95); border-bottom: 2px solid var(--cpns-color); box-shadow: 0 4px 15px rgba(0,0,0,0.05);}
+        header { position: sticky; top: 0; z-index: 1000; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); border-bottom: 2px solid var(--cpns-color); box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
         .nav-container { max-width: 1200px; margin: 0 auto; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
         .nav-menu { display: flex; gap: 25px; list-style: none; }
         .nav-link { color: var(--text-main); text-decoration: none; font-size: 14px; font-weight: 700; padding: 10px 0; transition: 0.3s; }
@@ -82,7 +85,7 @@
         .floating-saweria:hover { transform: translateY(-5px); }
 
         /* HERO SECTION */
-        .hero-section { position: relative; width: 100%; padding: 100px 20px 80px 20px; overflow: hidden; margin-bottom: 20px; }
+        .hero-section { position: relative; width: 100%; padding: 90px 20px 70px 20px; overflow: hidden; margin-bottom: 20px; }
         #techCanvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; opacity: 0.5; }
         .hero-content { position: relative; z-index: 2; max-width: 950px; margin: 0 auto; text-align: center; }
         
@@ -92,35 +95,43 @@
         .hero-content p { color: #475569; font-size: clamp(16px, 2vw, 18px); font-weight: 500; max-width: 850px; margin: 25px auto 0 auto; line-height: 1.7; }
 
         /* MAIN WRAPPER */
-        .main-wrapper { max-width: 1200px; margin: 0 auto 80px auto; padding: 0 20px; position: relative; z-index: 2;}
-        .category-block { background: var(--bg-card); border: 1px solid var(--card-border); border-top: 4px solid var(--cpns-color); border-radius: 16px; padding: 40px; margin-bottom: 40px; box-shadow: var(--shadow-soft); }
-        #bumn { border-top-color: var(--bumn-color); } #snbt { border-top-color: var(--utbk-color); }
+        .main-wrapper { max-width: 1200px; margin: 0 auto 80px auto; padding: 0 20px; position: relative; z-index: 2; }
+        .category-block { background: var(--bg-card); border: 1px solid var(--card-border); border-top: 4px solid var(--cpns-color); border-radius: 16px; padding: 40px; margin-bottom: 40px; box-shadow: var(--shadow-soft); scroll-margin-top: 95px; }
+        #tkd { border-top-color: var(--bumn-color); } 
+        #snbt { border-top-color: var(--utbk-color); }
         
-        .category-header { text-align: center; margin-bottom: 35px; border-bottom: 1px solid var(--card-border); padding-bottom: 30px;}
-        .category-header i { font-size: 40px; margin-bottom: 15px; }
-        .category-header h2 { font-size: 28px; font-weight: 800; margin-bottom: 15px;}
-        .category-desc { color: var(--text-muted); font-size: 15px; font-weight: 500; max-width: 800px; margin: 0 auto; background: var(--bg-main); padding: 20px; border-radius: 12px; border: 1px solid var(--card-border); text-align: left; line-height: 1.7;}
+        .category-header { text-align: center; margin-bottom: 35px; border-bottom: 1px solid var(--card-border); padding-bottom: 30px; }
+        .category-header i { font-size: 40px; margin-bottom: 15px; display: inline-block; }
+        .category-header h2 { font-size: 28px; font-weight: 800; margin-bottom: 15px; }
+        .category-desc { color: var(--text-muted); font-size: 15px; font-weight: 500; max-width: 800px; margin: 0 auto; background: var(--bg-main); padding: 20px; border-radius: 12px; border: 1px solid var(--card-border); text-align: left; line-height: 1.7; }
         
-        .modul-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; margin-top: 35px; }
+        /* VIP FAST-TRACK BANNER */
+        .vip-banner { background: linear-gradient(135deg, #0f172a, #1e293b); color: #ffffff; border-radius: 14px; padding: 24px 28px; margin-top: 25px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; border: 1px solid #334155; }
+        .vip-banner-text h3 { font-size: 18px; font-weight: 800; color: #f8fafc; margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+        .vip-banner-text p { font-size: 14px; color: #cbd5e1; margin: 0; }
+        .btn-vip-banner { background: linear-gradient(135deg, #f59e0b, #d97706); color: #ffffff; padding: 12px 24px; border-radius: 10px; font-weight: 800; font-size: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: 0.2s; white-space: nowrap; }
+        .btn-vip-banner:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(245, 158, 11, 0.35); }
+
+        .modul-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 25px; margin-top: 35px; }
 
         .modul-card { background: #ffffff; border: 1px solid var(--card-border); border-radius: 12px; padding: 28px 24px; display: flex; flex-direction: column; justify-content: space-between; transition: all 0.2s ease-in-out; height: 100%; position: relative; box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
         .modul-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); border-color: var(--cpns-color); }
         
         .modul-card-badge { position: absolute; top: -12px; right: 20px; background: var(--cpns-color); color: #fff; font-size: 11px; font-weight: 800; padding: 5px 14px; border-radius: 20px; letter-spacing: 0.5px; text-transform: uppercase; }
 
-        .modul-title { font-size: 18px; font-weight: 800; margin-bottom: 15px; display: flex; align-items: center; gap: 10px; color: var(--text-main);}
+        .modul-title { font-size: 18px; font-weight: 800; margin-bottom: 15px; display: flex; align-items: center; gap: 10px; color: var(--text-main); }
         .modul-title i { font-size: 18px; color: var(--cpns-color); }
         
-        .modul-composition { list-style: none; margin-bottom: 20px; flex-grow: 1;}
-        .modul-composition li { font-size: 14px; color: #334155; margin-bottom: 10px; display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; font-weight: 500;}
-        .modul-composition li i { color: #10b981; margin-top: 3px; font-size: 13px; flex-shrink: 0;}
+        .modul-composition { list-style: none; margin-bottom: 20px; flex-grow: 1; }
+        .modul-composition li { font-size: 14px; color: #334155; margin-bottom: 10px; display: flex; align-items: flex-start; gap: 10px; line-height: 1.5; font-weight: 500; }
+        .modul-composition li i { color: #10b981; margin-top: 3px; font-size: 13px; flex-shrink: 0; }
         
         .modul-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; padding-top: 15px; border-top: 1px dashed var(--card-border); }
         .meta-tag { background: #f1f5f9; padding: 6px 12px; border-radius: 6px; font-size: 12px; color: #475569; font-weight: 700; display: inline-flex; align-items: center; gap: 5px; }
-        .meta-highlight { background: rgba(16, 185, 129, 0.15); color: #059669; border: 1px solid #10b981;}
+        .meta-highlight { background: rgba(16, 185, 129, 0.15); color: #059669; border: 1px solid #10b981; }
         .meta-terabox { background: rgba(59, 130, 246, 0.1); color: #2563eb; border: 1px solid rgba(59, 130, 246, 0.3); }
 
-        .btn-action { width: 100%; text-decoration: none; text-align: center; padding: 13px; border-radius: 8px; font-size: 14px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: 0.2s; border: none; cursor: pointer;}
+        .btn-action { width: 100%; text-decoration: none; text-align: center; padding: 13px; border-radius: 8px; font-size: 14px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: 0.2s; border: none; cursor: pointer; }
         .btn-play { background: var(--cpns-color); color: #fff; box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3); }
         .btn-play:hover { background: #2563eb; transform: translateY(-2px); }
         .btn-secondary { background: #f8fafc; color: #334155; border: 1px solid #cbd5e1; }
@@ -129,19 +140,19 @@
         .password-hint { font-size: 11px; color: #64748b; text-align: center; margin-top: 10px; font-weight: 600; }
 
         /* ================= CSS ARTIKEL PILIHAN (BLOG CARDS) ================= */
-        .blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 30px; margin-top: 20px; }
-        .blog-card { background: var(--bg-card); border: 1px solid var(--card-border); border-radius: 20px; overflow: hidden; text-decoration: none; color: var(--text-main); transition: 0.3s; display: flex; flex-direction: column; box-shadow: var(--shadow-soft); text-align: left;}
+        .blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 30px; margin-top: 20px; }
+        .blog-card { background: var(--bg-card); border: 1px solid var(--card-border); border-radius: 20px; overflow: hidden; text-decoration: none; color: var(--text-main); transition: 0.3s; display: flex; flex-direction: column; box-shadow: var(--shadow-soft); text-align: left; }
         .blog-card:hover { transform: translateY(-7px); box-shadow: 0 15px 30px -5px rgba(99, 102, 241, 0.2); border-color: rgba(99, 102, 241, 0.4); }
-        .blog-img { width: 100%; height: 200px; background: #e2e8f0; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center;}
+        .blog-img { width: 100%; height: 200px; background: #e2e8f0; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
         .blog-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
         .blog-card:hover .blog-img img { transform: scale(1.05); }
-        .blog-badge { position: absolute; top: 15px; left: 15px; background: rgba(255,255,255,0.95); padding: 5px 12px; border-radius: 20px; font-size: 11px; font-weight: 800; backdrop-filter: blur(5px); color: #4f46e5;}
+        .blog-badge { position: absolute; top: 15px; left: 15px; background: rgba(255,255,255,0.95); padding: 5px 12px; border-radius: 20px; font-size: 11px; font-weight: 800; backdrop-filter: blur(5px); color: #4f46e5; }
         .blog-info { padding: 25px; display: flex; flex-direction: column; flex-grow: 1; }
-        .blog-info h3 { font-size: 19px; font-weight: 800; margin-bottom: 10px; line-height: 1.4; transition: color 0.3s;}
+        .blog-info h3 { font-size: 19px; font-weight: 800; margin-bottom: 10px; line-height: 1.4; transition: color 0.3s; }
         .blog-card:hover .blog-info h3 { color: #6366f1; }
         .blog-info p { font-size: 14.5px; color: var(--text-muted); margin-bottom: 20px; flex-grow: 1; }
         .blog-meta { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 700; color: #94a3b8; border-top: 1px solid var(--card-border); padding-top: 15px; }
-        .read-more { color: #6366f1; display: flex; align-items: center; gap: 5px;}
+        .read-more { color: #6366f1; display: flex; align-items: center; gap: 5px; }
 
         /* ================= MEGA FOOTER ================= */
         footer { padding: 60px 20px 20px 20px; background: var(--bg-card); color: var(--text-muted); font-size: 14px; border-top: 1px solid var(--card-border); }
@@ -155,18 +166,19 @@
         .footer-col ul li a:hover { color: var(--cpns-color); }
         .footer-col ul li a:hover::before { opacity: 1; transform: translateX(3px); }
         
-        .footer-bottom { text-align: center; padding-top: 25px; border-top: 1px solid var(--card-border); color: var(--text-muted); font-size: 13px; font-weight: 600; display: flex; flex-direction: column; gap: 10px; align-items: center;}
-        .footer-links-inline { display: flex; gap: 20px; justify-content: center; margin-bottom: 10px; flex-wrap: wrap;}
-        .footer-links-inline a { color: var(--text-muted); text-decoration: none; transition: 0.2s;}
-        .footer-links-inline a:hover { color: var(--cpns-color);}
+        .footer-bottom { text-align: center; padding-top: 25px; border-top: 1px solid var(--card-border); color: var(--text-muted); font-size: 13px; font-weight: 600; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+        .footer-links-inline { display: flex; gap: 20px; justify-content: center; margin-bottom: 10px; flex-wrap: wrap; }
+        .footer-links-inline a { color: var(--text-muted); text-decoration: none; transition: 0.2s; }
+        .footer-links-inline a:hover { color: var(--cpns-color); }
 
         @media (max-width: 768px) {
-            .nav-menu { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: #fff; border-bottom: 1px solid var(--card-border); flex-direction: column; padding: 20px; gap: 15px; box-shadow: var(--shadow-soft);}
+            .nav-menu { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: #fff; border-bottom: 1px solid var(--card-border); flex-direction: column; padding: 20px; gap: 15px; box-shadow: var(--shadow-soft); }
             .nav-menu.active { display: flex; }
             .menu-toggle { display: block; }
             .category-block { padding: 25px 15px; }
             .hero-section { padding: 60px 20px 40px 20px; }
-            .modul-grid { grid-template-columns: 1fr; }
+            .modul-grid, .blog-grid { grid-template-columns: 1fr; }
+            .floating-saweria { bottom: 20px; right: 20px; padding: 10px 16px; font-size: 13px; }
         }
     </style>
     
@@ -187,6 +199,7 @@
       {
         "@context": "https://schema.org",
         "@type": "ItemList",
+        "name": "Daftar Kategori Tryout Mivida",
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -242,7 +255,7 @@
             <i class="fa-solid fa-bars menu-toggle" id="menuToggle" aria-label="Buka navigasi menu" role="button" tabindex="0"></i>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="/#skd" class="nav-link">SKD</a></li>
-                <li><a href="/#tkd" class="nav-link">TKD & AKHLAK</a></li>
+                <li><a href="/#tkd" class="nav-link">TKD &amp; AKHLAK</a></li>
                 <li><a href="/#snbt" class="nav-link">SNBT</a></li>
                 <li><a href="/blog/" class="nav-link">Jurnal Edukasi</a></li>
             </ul>
@@ -257,20 +270,20 @@
             <div class="hero-content">
                 <div class="hero-badge">
                     <i class="fa-solid fa-shield-halved" aria-hidden="true"></i> 
-                    Gladi Bersih Teknis & Psikologis BKN
+                    Gladi Bersih Teknis &amp; Psikologis BKN
                 </div>
-                <h1>Platform <span>try out cpns</span> & <span>simulasi cat bkn</span> Terlengkap</h1>
+                <h1>Platform <span>try out cpns</span> &amp; <span>simulasi cat bkn</span> Terlengkap</h1>
                 <p>Siap menghadapi <strong>tes cpns</strong> tahun ini? Persiapan yang matang adalah kuncinya. Dapatkan pengalaman <strong>simulasi cat bkn</strong> persis aslinya di sini! Kami menyediakan <strong>try out cpns gratis</strong> dan <strong>tryout skd gratis</strong> buat kamu yang ingin melatih kecepatan. Mulai <strong>latihan soal cpns</strong> dan akses <strong>bank soal cpns</strong> terlengkap. Yuk, ikuti <strong>simulasi cat online gratis</strong> sekarang dan jadikan Mivida teman setiamu menembus passing grade!</p>
             </div>
         </section>
 
         <div class="main-wrapper">
             
-            <!-- SEKSI ARTIKEL PILIHAN (FEATURED POSTS / RANDOM POST) -->
+            <!-- SEKSI ARTIKEL PILIHAN (FEATURED POSTS) -->
             <section class="category-block" id="artikel-pilihan" style="border-top-color: #6366f1;">
                 <div class="category-header">
                     <i class="fa-solid fa-newspaper" style="color: #6366f1;"></i>
-                    <h2>Artikel & Panduan CPNS Pilihan</h2>
+                    <h2>Artikel &amp; Panduan CPNS Pilihan</h2>
                     <div class="category-desc">
                         <p>Temukan <strong>kumpulan soal cpns pdf</strong>, strategi <strong>latihan skd cpns</strong>, dan panduan lengkap <strong>tes soal cpns</strong> untuk menunjang <strong>simulasi cat</strong> kamu menuju kursi ASN idaman.</p>
                     </div>
@@ -283,7 +296,7 @@
                             <span class="blog-badge"><i class="fa-solid fa-star"></i> Panduan Utama</span>
                         </div>
                         <div class="blog-info">
-                            <h3>Panduan Lengkap Lolos SKD CPNS 2027: Bedah Materi & Strategi</h3>
+                            <h3>Panduan Lengkap Lolos SKD CPNS 2027: Bedah Materi &amp; Strategi</h3>
                             <p>Pelajari strategi lolos SKD CPNS lengkap dengan bedah materi TWK, TIU, TKP, dan tips sukses anti gagal.</p>
                             <div class="blog-meta">
                                 <span><i class="fa-solid fa-eye"></i> Paling Dicari</span>
@@ -298,7 +311,7 @@
                             <span class="blog-badge"><i class="fa-solid fa-building-user"></i> Analisis Formasi</span>
                         </div>
                         <div class="blog-info">
-                            <h3>Bongkar Rincian Formasi CPNS: Jurusan Paling Diburu & Trik Lolos</h3>
+                            <h3>Bongkar Rincian Formasi CPNS: Jurusan Paling Diburu &amp; Trik Lolos</h3>
                             <p>Cek apakah jurusanmu masuk daftar paling dicari, dan temukan trik jitu nembak instansi sepi peminat.</p>
                             <div class="blog-meta">
                                 <span><i class="fa-solid fa-fire"></i> Strategi</span>
@@ -313,7 +326,7 @@
                             <span class="blog-badge"><i class="fa-solid fa-calculator"></i> Masterclass TIU</span>
                         </div>
                         <div class="blog-info">
-                            <h3>Bedah Tuntas Materi TIU CPNS: Rumus Cepat & Cara Jawab Kilat</h3>
+                            <h3>Bedah Tuntas Materi TIU CPNS: Rumus Cepat &amp; Cara Jawab Kilat</h3>
                             <p>Kuasai rumus cepat numerik, trik silogisme verbal, dan pola figural rahasia. Taklukkan soal hitungan sulit!</p>
                             <div class="blog-meta">
                                 <span><i class="fa-solid fa-book-open"></i> Bedah Materi</span>
@@ -324,7 +337,7 @@
                 </div>
                 
                 <div style="text-align: center; margin-top: 30px;">
-                    <a href="/blog/" class="btn-action btn-secondary" style="display: inline-block; width: auto; padding: 12px 30px;"><i class="fa-solid fa-book-open-reader"></i> Lihat Semua Artikel & Panduan</a>
+                    <a href="/blog/" class="btn-action btn-secondary" style="display: inline-flex; width: auto; padding: 12px 30px;"><i class="fa-solid fa-book-open-reader"></i> Lihat Semua Artikel &amp; Panduan</a>
                 </div>
             </section>
 
@@ -338,7 +351,16 @@
                         <div style="font-weight: 800; color: var(--text-main); margin-bottom: 8px;">
                             <i class="fa-solid fa-brain" style="color: var(--cpns-color); font-size: 1em; margin-right: 6px;"></i>Kepatuhan Ketat HOTS (Higher Order Thinking Skills)
                         </div>
-                        <p style="margin-bottom: 15px;">Dapatkan akses <strong>kumpulan soal cpns</strong> dan pelajari <strong>ebook soal cpns dan pembahasan</strong> secara interaktif. Modul <strong>latihan cpns</strong> kami dirancang untuk simulasi <strong>tes cpns online</strong> yang akurat: <b>TIU</b> untuk <strong>tes tiu online</strong>, <b>TWK</b> untuk pendalaman studi kasus, dan <b>TKP</b>. Rasakan pengalaman <strong>simulasi bkn</strong> dengan pengaturan waktu yang presisi!</p>
+                        <p style="margin-bottom: 0;">Dapatkan akses <strong>kumpulan soal cpns</strong> dan pelajari <strong>ebook soal cpns dan pembahasan</strong> secara interaktif. Modul <strong>latihan cpns</strong> kami dirancang untuk simulasi <strong>tes cpns online</strong> yang akurat: <b>TIU</b> untuk <strong>tes tiu online</strong>, <b>TWK</b> untuk pendalaman studi kasus, dan <b>TKP</b>. Rasakan pengalaman <strong>simulasi bkn</strong> dengan pengaturan waktu yang presisi!</p>
+                    </div>
+
+                    <!-- BANNER AKSES VIP BUNDLE -->
+                    <div class="vip-banner" style="max-width: 800px; margin-left: auto; margin-right: auto; text-align: left;">
+                        <div class="vip-banner-text">
+                            <h3><i class="fa-solid fa-crown" style="color: #f59e0b;"></i> Paket All-Access VIP (7 Chapter + E-Book PDF)</h3>
+                            <p>Buka seluruh kunci modul SKD secara instan dalam 1 paket tanpa perlu unduh satu per satu.</p>
+                        </div>
+                        <a href="#LINK_PRODUK_VIP_LYNK_MAYAR" target="_blank" rel="noopener" class="btn-vip-banner"><i class="fa-solid fa-bolt"></i> Ambil Akses VIP</a>
                     </div>
                 </div>
                 
@@ -389,9 +411,9 @@
                         <div class="modul-info">
                             <h3 class="modul-title"><i class="fa-solid fa-ranking-star" aria-hidden="true"></i> Chapter 3: SKD Final Tryout</h3>
                             <ul class="modul-composition">
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Kombinatorika & figural 3D.</span></li>
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TWK (30 Soal):</b> Hubungan internasional & kebijakan publik.</span></li>
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TKP (45 Soal):</b> Anti-radikalisme & etika instansi.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Kombinatorika &amp; figural 3D.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TWK (30 Soal):</b> Hubungan internasional &amp; kebijakan publik.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TKP (45 Soal):</b> Anti-radikalisme &amp; etika instansi.</span></li>
                             </ul>
                             <div class="modul-meta">
                                 <span class="meta-tag meta-terabox"><i class="fa-solid fa-lock" aria-hidden="true"></i> Membutuhkan Kunci</span>
@@ -411,7 +433,7 @@
                         <div class="modul-info">
                             <h3 class="modul-title"><i class="fa-solid fa-crown" aria-hidden="true"></i> Chapter 4: SKD Elite Simulation</h3>
                             <ul class="modul-composition">
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Jebakan waktu & barisan bilangan kompleks.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Jebakan waktu &amp; barisan bilangan kompleks.</span></li>
                                 <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TWK (30 Soal):</b> Analisis amandemen UUD terbaru.</span></li>
                                 <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TKP (45 Soal):</b> Dilema prioritas ganda tingkat elit.</span></li>
                             </ul>
@@ -433,9 +455,9 @@
                         <div class="modul-info">
                             <h3 class="modul-title"><i class="fa-solid fa-award" aria-hidden="true"></i> Chapter 5: SKD Master Challenge</h3>
                             <ul class="modul-composition">
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Penalaran analitis & kecukupan data.</span></li>
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TWK (30 Soal):</b> Pengamalan Pancasila & Sejarah Kritis.</span></li>
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TKP (45 Soal):</b> Manajemen konflik & kepemimpinan digital.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Penalaran analitis &amp; kecukupan data.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TWK (30 Soal):</b> Pengamalan Pancasila &amp; Sejarah Kritis.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TKP (45 Soal):</b> Manajemen konflik &amp; kepemimpinan digital.</span></li>
                             </ul>
                             <div class="modul-meta">
                                 <span class="meta-tag meta-terabox"><i class="fa-solid fa-lock" aria-hidden="true"></i> Membutuhkan Kunci</span>
@@ -455,9 +477,9 @@
                         <div class="modul-info">
                             <h3 class="modul-title"><i class="fa-solid fa-star" aria-hidden="true"></i> Chapter 6: SKD Super Intensif</h3>
                             <ul class="modul-composition">
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Prediksi hitungan cepat & spasial akurat.</span></li>
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TWK (30 Soal):</b> Pilar negara & wawasan kebangsaan.</span></li>
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TKP (45 Soal):</b> Profesionalisme & sosial budaya.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Prediksi hitungan cepat &amp; spasial akurat.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TWK (30 Soal):</b> Pilar negara &amp; wawasan kebangsaan.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TKP (45 Soal):</b> Profesionalisme &amp; sosial budaya.</span></li>
                             </ul>
                             <div class="modul-meta">
                                 <span class="meta-tag meta-terabox"><i class="fa-solid fa-lock" aria-hidden="true"></i> Membutuhkan Kunci</span>
@@ -477,7 +499,7 @@
                         <div class="modul-info">
                             <h3 class="modul-title"><i class="fa-solid fa-gem" aria-hidden="true"></i> Chapter 7: SKD Eksekusi Terakhir</h3>
                             <ul class="modul-composition">
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Hitungan cepat & analitik spasial.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TIU (35 Soal):</b> Hitungan cepat &amp; analitik spasial.</span></li>
                                 <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TWK (30 Soal):</b> Sejarah dan implementasi UUD 1945.</span></li>
                                 <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TKP (45 Soal):</b> Profesionalisme jaringan kerja.</span></li>
                             </ul>
@@ -497,15 +519,15 @@
                 </div>
             </section>
 
-            <!-- SEKSI TRYOUT BUMN -->
+            <!-- SEKSI TRYOUT BUMN (ID DISESUAIKAN DENGAN #tkd) -->
             <section class="category-block" id="tkd">
                 <div class="category-header">
                     <i class="fa-solid fa-briefcase" style="color: var(--bumn-color);" aria-hidden="true"></i>
-                    <h2>Latihan Soal & Tryout RBB BUMN 2027</h2>
+                    <h2>Latihan Soal &amp; Tryout RBB BUMN 2027</h2>
                     
                     <div class="category-desc">
                         <div style="font-weight: 800; color: var(--text-main); margin-bottom: 8px;">
-                            <i class="fa-solid fa-medal" style="color: var(--bumn-color); font-size: 1em; margin-right: 6px;"></i>Kuasai Core Values AKHLAK & Tembus TKD
+                            <i class="fa-solid fa-medal" style="color: var(--bumn-color); font-size: 1em; margin-right: 6px;"></i>Kuasai Core Values AKHLAK &amp; Tembus TKD
                         </div>
                         <p>Persaingan Rekrutmen Bersama BUMN tidak sekadar mencari kecerdasan, melainkan tata nilai. Latihan intensif <b>TKD</b> akan menyaring kecepatan kognitif Anda, sementara modul <b>AKHLAK</b> di Mivida dirancang khusus untuk membentuk pola pikir yang sejalan dengan standar kepemimpinan BUMN.</p>
                     </div>
@@ -543,8 +565,8 @@
                         <div class="modul-info">
                             <h3 class="modul-title"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Chapter 1: TPS Fundamental</h3>
                             <ul class="modul-composition">
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TPS (40 Soal):</b> Penalaran Umum & Kuantitatif.</span></li>
-                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>Literasi (70 Soal):</b> B. Indo, B. Inggris, & Pen. Matematika.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>TPS (40 Soal):</b> Penalaran Umum &amp; Kuantitatif.</span></li>
+                                <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span><b>Literasi (70 Soal):</b> B. Indo, B. Inggris, &amp; Pen. Matematika.</span></li>
                             </ul>
                         </div>
                         <div>
@@ -562,7 +584,7 @@
     <footer>
         <div class="footer-container">
             <div class="footer-col">
-                <h4>Info CPNS & Pendaftaran</h4>
+                <h4>Info CPNS &amp; Pendaftaran</h4>
                 <ul>
                     <li><a href="/blog/cara-daftar-cpns-panduan-lengkap-sscasn">Cara Daftar CPNS SSCASN</a></li>
                     <li><a href="/blog/rincian-formasi-cpns-jurusan-paling-dicari">Rincian Formasi CPNS 2027</a></li>
@@ -571,7 +593,7 @@
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Panduan SKD & Strategi</h4>
+                <h4>Panduan SKD &amp; Strategi</h4>
                 <ul>
                     <li><a href="/blog/panduan-lengkap-lolos-skd-cpns">Panduan Lengkap Lolos SKD</a></li>
                     <li><a href="/blog/panduan-latihan-cat-cpns-terlengkap">Panduan Latihan Sistem CAT</a></li>
@@ -589,10 +611,10 @@
         </div>
         
         <div class="footer-bottom">
-            <div class="footer-links-inline" style="display: flex; gap: 20px; justify-content: center; margin-bottom: 10px; flex-wrap: wrap;">
-                <a href="/tentang-kami" style="color: var(--text-muted); text-decoration: none; transition: 0.2s;">Tentang Kami</a>
+            <div class="footer-links-inline">
+                <a href="/tentang-kami">Tentang Kami</a>
                 <span style="color: var(--card-border);">|</span>
-                <a href="/kebijakan-privasi" style="color: var(--text-muted); text-decoration: none; transition: 0.2s;">Kebijakan Privasi</a>
+                <a href="/kebijakan-privasi">Kebijakan Privasi</a>
             </div>
             <p>&copy; 2027 Mivida (Pendidikanku) - mivida.id. All Rights Reserved.</p>
         </div>
@@ -611,8 +633,10 @@
         let width, height, particles;
 
         function initCanvas() {
+            const heroEl = document.querySelector('.hero-section');
+            if (!heroEl || !canvas) return;
             width = canvas.width = window.innerWidth;
-            height = canvas.height = document.querySelector('.hero-section').offsetHeight;
+            height = canvas.height = heroEl.offsetHeight;
             particles = [];
             let particleCount = window.innerWidth < 768 ? 30 : 60;
             for (let i = 0; i < particleCount; i++) particles.push(new Particle());
